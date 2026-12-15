@@ -2,12 +2,12 @@
  * Läser vanlig text-tab (ASCII-tab) som folk skriver själva:
  *   e|-----5-8-|
  *   B|---5-----|
- * Tecken som stöds: siffror (band), h (hammer-on), p (pull-off), b (bend), r (släpp), / \ (slide), ~ (vibrato), x (död ton), | (taktstreck).
+ * Tecken som stöds: siffror (band), t (tapping med högerhanden), h (hammer-on), p (pull-off), b (bend), r (släpp), / \ (slide), ~ (vibrato), x (död ton), | (taktstreck).
  */
 export interface TabNote { col: number; bar: number; string: number; fret: number; techniques: string[]; dead?: boolean; bend?: number }
 export interface TabSong { notes: TabNote[]; columns: number; bars: number; strings: number }
 
-const STRING_LINE = /^\s*([A-Ga-g][#b]?)?\s*[|:]?([-0-9hpbr/\\~x|()\s.*]+)$/;
+const STRING_LINE = /^\s*([A-Ga-g][#b]?)?\s*[|:]?([-0-9hpbrt/\\~x|()\s.*]+)$/;
 
 export function parseTab(text: string, strings = 6): TabSong {
   const lines = text.split(/\r?\n/);
@@ -37,6 +37,7 @@ export function parseTab(text: string, strings = 6): TabSong {
           const after = line[y], before = line[x - 1];
           if (after === 'b') { tech.push('bend'); const nm = /^b\(?([0-9]+)/.exec(line.slice(y)); bend = nm ? Number(nm[1]) - Number(num) : 2 }
           if (after === '~' || line.slice(y, y + 2) === '~~') tech.push('vibrato');
+          if (after === 't') tech.push('tap');
           if (before === 'h') tech.push('hammer'); if (before === 'p') tech.push('pull');
           if (before === '/' || before === '\\') tech.push('slide');
           notes.push({ col: colBase + col, bar: barBase + bar, string: n - 1 - r + (strings - n), fret: Number(num), techniques: tech, bend });
@@ -71,4 +72,32 @@ export function writeTab(items: { string: number; fret: number }[], strings = 6,
     if ((i + 1) % perBar === 0) rows.forEach((r) => r.push('|'));
   });
   return rows.reverse().map((r) => r.join('')).join('\n');
+}
+
+const TAB_STRINGS = ['e', 'B', 'G', 'D', 'A', 'E'];
+/**
+ * Bygger rätt linjerad tab från en kort beskrivning, så att kolumnerna alltid stämmer.
+ * tabFrom('E5 A7 D7h9 | G7b9+B8') ger sex rader. '+' = samtidigt, '|' = taktstreck.
+ */
+export function tabFrom(seq: string): string {
+  const cols = seq.trim().split(/\s+/).map((c) => {
+    if (c === '|') return null;
+    const o: Record<string, string> = {};
+    for (const n of c.split('+')) { if (!TAB_STRINGS.includes(n[0])) throw new Error(`Okänd sträng i "${c}"`); o[n[0]] = n.slice(1) }
+    return o;
+  });
+  return TAB_STRINGS.map((s) => s + '|' + cols.map((c) => {
+    if (!c) return '|';
+    const w = Math.max(...Object.values(c).map((v) => v.length)) + 1; const v = c[s] ?? '';
+    return '-' + v + '-'.repeat(w - v.length);
+  }).join('') + '|').join('\n');
+}
+
+/** Fyller ut en tab som bara visar några strängar till alla sex, så att strängarna hamnar rätt. */
+export function padTab(tab: string): string {
+  const lines = tab.split('\n'); const by = new Map<string, string>();
+  for (const l of lines) { const m = /^([eBGDAE])\|/.exec(l); if (!m) return tab; by.set(m[1], l) }
+  if (by.size === 6 || by.size === 0) return tab;
+  const width = Math.max(...lines.map((l) => l.length));
+  return TAB_STRINGS.map((s) => by.get(s) ?? s + '|' + '-'.repeat(width - 3) + '|').join('\n');
 }

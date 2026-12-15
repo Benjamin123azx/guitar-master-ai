@@ -1,0 +1,1542 @@
+{
+ "source": "Porterat från Gura (program.js och drills.js), 2026-12-15",
+ "modules": [
+  {
+   "id": "barre",
+   "name": "Barré på riktigt",
+   "desc": "Alla vanliga ackordtyper som flyttbara barréformer, plus uthållighet och snabba byten. Grunden för allt som kommer sedan.",
+   "levels": "Nivå 3–4"
+  },
+  {
+   "id": "treklanger",
+   "name": "Treklanger och CAGED",
+   "desc": "Små ackord på tre strängar över hela halsen. Det är så Mayer, Hendrix och de flesta proffs kompar: små, rörliga grepp i stället för stora barréer.",
+   "levels": "Nivå 4–5"
+  },
+  {
+   "id": "mayerstil",
+   "name": "Mayer- och Hendrixstil",
+   "desc": "Kompet som är både ackord och melodi: tummen på basen, små treklanger, hammer-ons, dubbelgrepp och fyllnader mellan sångfraserna. Det är stilen i Slow Dancing in a Burning Room, Little Wing och Gravity.",
+   "levels": "Nivå 5–6"
+  },
+  {
+   "id": "farg",
+   "name": "Färgackord och jazz",
+   "desc": "Slash-ackord, sus, add9, 9- och 13-ackord, skalackord, drop 2 och drop 3. Det som får komp att låta som soul, jazz och neo-soul.",
+   "levels": "Nivå 5–7"
+  },
+  {
+   "id": "lead",
+   "name": "Leadteknik på riktigt",
+   "desc": "Böjningar som alltid träffar, vibrato, legato, hybridplock, arpeggion, att binda ihop lägena och hastighet som byggs rent.",
+   "levels": "Nivå 6–9"
+  },
+  {
+   "id": "rytm",
+   "name": "Rytm på hög nivå",
+   "desc": "Sextondelsfunk, accenter, dämpade slag, förskjutning och udda taktarter. Det som skiljer en okej kompgitarrist från en som alla vill spela med.",
+   "levels": "Nivå 5–8"
+  },
+  {
+   "id": "gehor",
+   "name": "Gehör, greppbräda och transkribering",
+   "desc": "Hitta vilken ton som helst direkt, höra vad ett ackord har för funktion, och plocka solon själv med transkriberingsverktyget.",
+   "levels": "Nivå 4–9"
+  }
+ ],
+ "chords": {
+  "A (E-form)": [
+   "577655",
+   "134211",
+   5
+  ],
+  "A13": [
+   "5x567x",
+   "1x234x"
+  ],
+  "A7 (E-form)": [
+   "575655",
+   "131211",
+   5
+  ],
+  "A7sus4 (E-form)": [
+   "575755",
+   "131411",
+   5
+  ],
+  "Adim7": [
+   "5x454x",
+   "2x313x"
+  ],
+  "Am": [
+   "x02210",
+   "x02310"
+  ],
+  "Am (E-form)": [
+   "577555",
+   "134111",
+   5
+  ],
+  "Am/G": [
+   "3x2210",
+   "4x2310"
+  ],
+  "Am11": [
+   "5x553x",
+   "2x341x"
+  ],
+  "Am7 (E-form)": [
+   "575555",
+   "131111",
+   5
+  ],
+  "Am7b5": [
+   "5x554x",
+   "2x341x"
+  ],
+  "Am9": [
+   "5x5557",
+   "1x1114",
+   5
+  ],
+  "Amaj7 (E-form)": [
+   "5x665x",
+   "1x342x"
+  ],
+  "C": [
+   "x32010",
+   "x32010"
+  ],
+  "C (A-D-G, 1:a omv)": [
+   "x755xx",
+   ""
+  ],
+  "C (A-D-G, 2:a omv)": [
+   "xaa9xx",
+   ""
+  ],
+  "C (A-D-G, grund)": [
+   "x320xx",
+   ""
+  ],
+  "C (A-form)": [
+   "x35553",
+   "x13331",
+   3
+  ],
+  "C (D-G-B, 1:a omv)": [
+   "xxecdx",
+   ""
+  ],
+  "C (D-G-B, 2:a omv)": [
+   "xx555x",
+   ""
+  ],
+  "C (D-G-B, grund)": [
+   "xxa98x",
+   ""
+  ],
+  "C (G-B-e, 1:a omv)": [
+   "xxx988",
+   ""
+  ],
+  "C (G-B-e, 2:a omv)": [
+   "xxxcdc",
+   ""
+  ],
+  "C (G-B-e, grund)": [
+   "xxx553",
+   ""
+  ],
+  "C+": [
+   "x3211x",
+   "x3211x"
+  ],
+  "C, A-form": [
+   "x35553",
+   "x13331",
+   3
+  ],
+  "C, C-form": [
+   "x32010",
+   "x32010"
+  ],
+  "C, D-form": [
+   "xxacdc",
+   "xx1243"
+  ],
+  "C, E-form": [
+   "8aa988",
+   "134211",
+   8
+  ],
+  "C, G-form": [
+   "xx5558",
+   "xx1114",
+   5
+  ],
+  "C/E": [
+   "032010",
+   "032010"
+  ],
+  "C13": [
+   "x3x355",
+   "x1x234"
+  ],
+  "C6 (A-form)": [
+   "x35555",
+   "x13333"
+  ],
+  "C6/9": [
+   "x32233",
+   "x21134"
+  ],
+  "C7 (A-form)": [
+   "x35353",
+   "x13141",
+   3
+  ],
+  "C9": [
+   "x32333",
+   "x21333"
+  ],
+  "Cadd9": [
+   "x32030",
+   "x21030"
+  ],
+  "Cdim7": [
+   "x3424x",
+   "x2314x"
+  ],
+  "Cm (A-form)": [
+   "x35543",
+   "x13421",
+   3
+  ],
+  "Cm (G-B-e, 1:a omv)": [
+   "xxx888",
+   ""
+  ],
+  "Cm (G-B-e, 2:a omv)": [
+   "xxxcdb",
+   ""
+  ],
+  "Cm (G-B-e, grund)": [
+   "xxx543",
+   ""
+  ],
+  "Cm7 (A-form)": [
+   "x35343",
+   "x13121",
+   3
+  ],
+  "Cm7b5": [
+   "x3434x",
+   "x1324x"
+  ],
+  "Cm9": [
+   "x31333",
+   "x21333"
+  ],
+  "Cmaj7 (A-form)": [
+   "x35453",
+   "x13241",
+   3
+  ],
+  "Cmaj7 (drop 2)": [
+   "xx9988",
+   "xx2311",
+   8
+  ],
+  "Cmaj7 (drop 2, A)": [
+   "x3545x",
+   "x1324x"
+  ],
+  "Cmaj7 (drop 2, högt)": [
+   "xx5557",
+   "xx1114",
+   5
+  ],
+  "Cmaj7 (skal5)": [
+   "x324xx",
+   "x214xx"
+  ],
+  "Cmaj9": [
+   "x32433",
+   "x21433"
+  ],
+  "Csus2 (A-form)": [
+   "x35533",
+   "x13411",
+   3
+  ],
+  "Csus4 (A-form)": [
+   "x35563",
+   "x13341",
+   3
+  ],
+  "D": [
+   "xx0232",
+   "xx0132"
+  ],
+  "D (A-form)": [
+   "x57775",
+   "x13331",
+   5
+  ],
+  "D/F#": [
+   "2x0232",
+   "1x0243"
+  ],
+  "Dm": [
+   "xx0231",
+   "xx0231"
+  ],
+  "Dm7 (A-form)": [
+   "x57565",
+   "x13121",
+   5
+  ],
+  "Dm7 (drop 2)": [
+   "xxaaaa",
+   "xx1111",
+   10
+  ],
+  "Dm7 (drop 2, A)": [
+   "x5756x",
+   "x1312x"
+  ],
+  "Dm7 (skal5)": [
+   "x535xx",
+   "x214xx"
+  ],
+  "Dm9": [
+   "x53555",
+   "x21333"
+  ],
+  "Dsus2": [
+   "xx0230",
+   "xx0130"
+  ],
+  "Dsus4": [
+   "xx0233",
+   "xx0134"
+  ],
+  "E7#9": [
+   "x7678x",
+   "x2134x"
+  ],
+  "E7b9": [
+   "x7676x",
+   "x2131x"
+  ],
+  "Esus4": [
+   "022200",
+   "023400"
+  ],
+  "F": [
+   "133211",
+   "134211",
+   1
+  ],
+  "G": [
+   "320003",
+   "210003"
+  ],
+  "G (barré)": [
+   "355433",
+   "134211",
+   3
+  ],
+  "G/B": [
+   "x20003",
+   "x10003"
+  ],
+  "G13": [
+   "3x3455",
+   "1x1234"
+  ],
+  "G6": [
+   "320000",
+   "210000"
+  ],
+  "G7 (drop 2)": [
+   "xx9a8a",
+   "xx2314"
+  ],
+  "G7 (drop 3)": [
+   "3x343x",
+   "2x341x"
+  ],
+  "G7 (skal)": [
+   "3x34xx",
+   "1x23xx"
+  ],
+  "Gdim7 (drop 3)": [
+   "3x232x",
+   "2x131x"
+  ],
+  "Gm7 (drop 3)": [
+   "3x333x",
+   "1x234x"
+  ],
+  "Gm7b5 (drop 3)": [
+   "3x332x",
+   "2x341x"
+  ],
+  "Gmaj7 (drop 2, E)": [
+   "3544xx",
+   "1423xx"
+  ],
+  "Gmaj7 (drop 3)": [
+   "3x443x",
+   "2x341x"
+  ]
+ },
+ "exercises": [
+  {
+   "m": "barre",
+   "id": "barre-1",
+   "n": "Tumtestet: släpp spänningen",
+   "min": 3,
+   "src": "tonebase (tumtestet)",
+   "ch": [
+    "A (E-form)"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Ta A-barrén på band 5 (577655).",
+    "Kläm hårt med tummen i 10 sekunder.",
+    "Släpp sedan till precis så lite tryck att alla strängar fortfarande ringer, i 10 sekunder.",
+    "Upprepa sex gånger. Du lär handen hur lite som faktiskt behövs."
+   ],
+   "ok": "Alla sex strängar ringer med ett lätt grepp och tummen är avslappnad."
+  },
+  {
+   "m": "barre",
+   "id": "barre-2",
+   "n": "E-formens sju ackordtyper",
+   "min": 8,
+   "ch": [
+    "A (E-form)",
+    "Am (E-form)",
+    "A7 (E-form)",
+    "Am7 (E-form)",
+    "Amaj7 (E-form)",
+    "A7sus4 (E-form)",
+    "Am7b5"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Alla greppen har grundtonen A på tjocka E-strängen, band 5.",
+    "Spela dem i ordning, fyra slag var: dur, moll, 7, m7, maj7, 7sus4, m7b5.",
+    "Säg namnet högt vid varje byte.",
+    "Lägg märke till vilket finger som flyttas mellan dur, moll och 7. Ofta är det bara ett.",
+    "Flytta hela raden till band 3 (G) och band 8 (C)."
+   ],
+   "ok": "Alla sju typerna på tre olika grundtoner utan att titta i kartan."
+  },
+  {
+   "m": "barre",
+   "id": "barre-3",
+   "n": "A-formens nio ackordtyper",
+   "min": 8,
+   "ch": [
+    "C (A-form)",
+    "Cm (A-form)",
+    "C7 (A-form)",
+    "Cm7 (A-form)",
+    "Cmaj7 (A-form)",
+    "Csus4 (A-form)",
+    "Csus2 (A-form)",
+    "C6 (A-form)",
+    "Cm7b5"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Grundtonen C på A-strängen, band 3. Tjocka E-strängen spelas inte.",
+    "Spela typerna i ordning, fyra slag var, och säg namnet högt.",
+    "Flytta raden till band 5 (D) och band 7 (E)."
+   ],
+   "ok": "Alla nio typerna på tre grundtoner utan att titta."
+  },
+  {
+   "m": "barre",
+   "id": "barre-4",
+   "n": "Barrébyten på en minut",
+   "min": 6,
+   "timer": 60,
+   "src": "JustinGuitar (en-minutsbyten)",
+   "ch": [
+    "A (E-form)",
+    "D (A-form)",
+    "Am7 (E-form)",
+    "Dm7 (A-form)"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Par 1: A (E-form, band 5) och D (A-form, band 5). Samma band, olika form.",
+    "Tryck Starta 60 sekunder. Ett slag per ackord, byt så snabbt du kan, men rent.",
+    "Räkna rena byten. Ett byte där en sträng surrar räknas inte.",
+    "Par 2: Am7 och Dm7 på samma sätt.",
+    "Skriv in resultatet i loggen."
+   ],
+   "ok": "30 byten i minuten för att gå vidare, 60 som slutmål."
+  },
+  {
+   "m": "barre",
+   "id": "barre-5",
+   "n": "Barréstegen",
+   "min": 5,
+   "bpm": 60,
+   "ch": [
+    "A (E-form)"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "E-formens dur på band 1 (F). Fyra slag.",
+    "Glid upp ett band och spela fyra slag till. Fortsätt till band 12, sedan tillbaka ner.",
+    "Gör samma sak med moll, 7 och m7.",
+    "När det går: ett slag per ackord."
+   ],
+   "ok": "Hela stegen upp och ner på 100 BPM utan surr, ett slag per ackord."
+  },
+  {
+   "m": "barre",
+   "id": "barre-6",
+   "n": "Byt typ på samma grundton",
+   "min": 5,
+   "bpm": 70,
+   "ch": [
+    "Cmaj7 (A-form)",
+    "C7 (A-form)",
+    "Cm7 (A-form)",
+    "Cm7b5",
+    "Cdim7"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Grundton C, A-strängen band 3.",
+    "En takt var: maj7 → 7 → m7 → m7b5 → dim7.",
+    "Till varje byte: vilket finger flyttas? Oftast bara ett, ett band.",
+    "Höj tempot 5 BPM när ett varv går rent."
+   ],
+   "ok": "Ett ackord per slag på 110 BPM."
+  },
+  {
+   "m": "barre",
+   "id": "barre-7",
+   "n": "Dim7 och förstärkt",
+   "min": 4,
+   "ch": [
+    "Cdim7",
+    "Adim7",
+    "C+"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Ett dim7-ackord kan flyttas tre band upp eller ner och är fortfarande samma ackord. Spela Cdim7 på band 3, 6, 9 och 12.",
+    "C+ (förstärkt) låter osäkert. Spela C → C+ → F för att höra hur det vill vidare.",
+    "Övergångsackord: C → C#dim7 → Dm7 (dim7-ackordet ligger ett band under nästa ackord)."
+   ],
+   "ok": "Du hör och spelar dim7 som övergång mellan två ackord."
+  },
+  {
+   "m": "treklanger",
+   "id": "treklanger-1",
+   "n": "C-dur på G-, B- och e-strängen",
+   "min": 6,
+   "src": "JustinGuitar (treklanger, 1-2-3-oktav-cykeln)",
+   "ch": [
+    "C (G-B-e, grund)",
+    "C (G-B-e, 1:a omv)",
+    "C (G-B-e, 2:a omv)"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Tre grepp för samma C-ackord, uppför halsen: band 3–5, band 8–9 och band 12–13.",
+    "Spela dem i ordning: 1-2-3, sedan den första en oktav upp (band 15–17), och tillbaka 3-2-1.",
+    "Lyssna på vilken ton som ligger överst. Den ändras, ackordet är samma."
+   ],
+   "ok": "Alla tre formerna utan att titta, på 60 BPM, en form per takt."
+  },
+  {
+   "m": "treklanger",
+   "id": "treklanger-2",
+   "n": "Moll: sänk tersen",
+   "min": 5,
+   "src": "JustinGuitar",
+   "ch": [
+    "Cm (G-B-e, grund)",
+    "Cm (G-B-e, 1:a omv)",
+    "Cm (G-B-e, 2:a omv)"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Varje durtreklang blir moll om du sänker tersen (E) ett band till Eb.",
+    "Hitta tersen i varje form och sänk den.",
+    "Spela dur–moll–dur–moll i varje form."
+   ],
+   "ok": "Du gör dur till moll i alla tre formerna direkt."
+  },
+  {
+   "m": "treklanger",
+   "id": "treklanger-3",
+   "n": "Samma sak på D-, G- och B-strängen",
+   "min": 6,
+   "ch": [
+    "C (D-G-B, grund)",
+    "C (D-G-B, 1:a omv)",
+    "C (D-G-B, 2:a omv)"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Tre nya former för C, en sträng lägre.",
+    "Spela 1-2-3 och tillbaka.",
+    "Gör sedan G och F i samma former (flytta allt)."
+   ],
+   "ok": "C, F och G i alla tre formerna på D-G-B."
+  },
+  {
+   "m": "treklanger",
+   "id": "treklanger-4",
+   "n": "Och på A-, D- och G-strängen",
+   "min": 6,
+   "ch": [
+    "C (A-D-G, grund)",
+    "C (A-D-G, 1:a omv)",
+    "C (A-D-G, 2:a omv)"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Tre former till. Nu har du tolv: fyra stränggrupper gånger tre (den fjärde, E-A-D, är svår att låta bra och kan vänta).",
+    "Spela 1-2-3 och tillbaka."
+   ],
+   "ok": "C i alla nio former du lärt dig, utan att titta."
+  },
+  {
+   "m": "treklanger",
+   "id": "treklanger-5",
+   "n": "I–IV–V utan att flytta handen",
+   "min": 6,
+   "bpm": 60,
+   "src": "JustinGuitar (områden)",
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Välj ett område på halsen, till exempel band 7–10.",
+    "Hitta C, F och G på G-, B- och e-strängen inom det området, utan att flytta handen mer än två band.",
+    "Spela C–F–G–C, en takt var.",
+    "Gör samma sak i två andra områden."
+   ],
+   "ok": "I–IV–V i tre olika områden på 80 BPM."
+  },
+  {
+   "m": "treklanger",
+   "id": "treklanger-6",
+   "n": "Närmaste ton: röstföring",
+   "min": 6,
+   "bpm": 60,
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Spela C–Am–F–G med treklanger på G-, B- och e-strängen.",
+    "Regel: välj alltid den form där fingrarna flyttar minst. Ingen tonhöjd får hoppa mer än två band.",
+    "Det ska låta som tre små melodier som rör sig mjukt, inte ackord som hoppar."
+   ],
+   "ok": "Hela progressionen med max två bands förflyttning per byte."
+  },
+  {
+   "m": "treklanger",
+   "id": "treklanger-7",
+   "n": "CAGED: samma ackord på fem ställen",
+   "min": 8,
+   "ch": [
+    "C, C-form",
+    "C, A-form",
+    "C, G-form",
+    "C, E-form",
+    "C, D-form"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "C-dur i fem former uppför halsen.",
+    "För varje form: hitta treklangen på G-, B- och e-strängen inuti den. Den ligger alltid där.",
+    "Spela stor form, sedan bara treklangen, sedan stor form.",
+    "Gör samma sak med G-dur."
+   ],
+   "ok": "Du ser treklangerna inuti alla fem CAGED-formerna."
+  },
+  {
+   "m": "treklanger",
+   "id": "treklanger-8",
+   "n": "Treklanger i alla 12 tonarter",
+   "min": 8,
+   "bpm": 60,
+   "src": "JustinGuitar (tempo: egen rekommendation)",
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Kvintcirkeln baklänges: C F Bb Eb Ab Db Gb B E A D G.",
+    "Spela grundformen på G-, B- och e-strängen för varje ackord, en takt var.",
+    "Sedan med första omvändningen, sedan andra."
+   ],
+   "ok": "En form per slag på 80 BPM i alla 12 tonarter."
+  },
+  {
+   "m": "mayer",
+   "id": "mayerstil-1",
+   "n": "Tummen över halsen",
+   "min": 5,
+   "src": "Guitar World, Premier Guitar (Hendrix/Mayer-tekniken)",
+   "ch": [
+    "G (barré)"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Ta en G-barré på band 3, men byt pekfingret mot tummen på tjocka E-strängen: tummen greppar runt halsen och trycker band 3.",
+    "Resten av fingrarna är fria. Låt dem bara greppa D-, G- och B-strängen.",
+    "Spela basen med plektrumet, sedan de tre ljusa strängarna.",
+    "Tummen dämpar dessutom A-strängen med sin sida."
+   ],
+   "ok": "Basen och treklangen ringer rent, och handen är avslappnad."
+  },
+  {
+   "m": "mayer",
+   "id": "mayerstil-2",
+   "n": "Hammer-on in i ackordet",
+   "min": 6,
+   "bpm": 70,
+   "src": "Guitar World (ringfingrets hammer-on på tersen)",
+   "tab": "e|--------------|------------3-|\nB|------------5-|-------5h6----|\nG|-------5h7----|----5---------|\nD|----5---------|-5------------|\nA|-3------------|--------------|\nE|--------------|--------------|",
+   "txt": [],
+   "how": [
+    "C-dur i A-formen. Spela A-strängen, D-strängen, och G-strängen på band 5, hamra sedan upp till band 7.",
+    "Andra halvan: hamra in tersen på B-strängen (band 5 → 6) som ger moll → dur-känslan.",
+    "Spela långsamt, det ska låta som en liten melodi inuti ackordet."
+   ],
+   "ok": "Hammer-ons som låter lika starkt som de slagna tonerna, på 70 BPM."
+  },
+  {
+   "m": "mayer",
+   "id": "mayerstil-3",
+   "n": "Lillfingret: sus4, sus2 och tillbaka",
+   "min": 6,
+   "bpm": 70,
+   "src": "Premier Guitar (lillfingrets sus-utsmyckning)",
+   "ch": [
+    "D",
+    "Dsus4",
+    "Dsus2"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Håll D. Lillfingret lägger till sus4 (e-strängen band 3) och lyfter tillbaka.",
+    "Lyft långfingret för sus2 (öppen e) och sätt tillbaka.",
+    "Gör ett mönster: D – Dsus4 – D – Dsus2, åttondelar, och växla vilken sträng som spelas.",
+    "Gör samma sak med A och E i barréform."
+   ],
+   "ok": "Ett ackord som rör sig hela tiden, i tempo 70 i en minut."
+  },
+  {
+   "m": "mayer",
+   "id": "mayerstil-4",
+   "n": "Spela bara delar av ackordet",
+   "min": 5,
+   "bpm": 80,
+   "src": "Mayer-stil enligt Guitar World",
+   "ch": [
+    "C (A-form)"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Greppa hela ackordet men slå bara strängarna 6–4, sedan 4–2, sedan 3–1.",
+    "Sextondelar på 80: handen går hela tiden, du väljer vilka strängar som träffas.",
+    "Det är så kompet låter levande trots att ackordet är samma."
+   ],
+   "ok": "Fyra takter med växlande stränggrupper i jämna sextondelar."
+  },
+  {
+   "m": "mayer",
+   "id": "mayerstil-5",
+   "n": "Terser på G- och B-strängen",
+   "min": 6,
+   "bpm": 60,
+   "tab": "e|-----------------------------|\nB|-5--6--8--10--12--13--15--17-|\nG|-5--7--9--10--12--14--16--17-|\nD|-----------------------------|\nA|-----------------------------|\nE|-----------------------------|",
+   "txt": [],
+   "how": [
+    "Två toner samtidigt, en ters isär. Samma band = stor ters, B-strängen ett band lägre = liten ters.",
+    "Det här är C-durskalan i terser uppför halsen.",
+    "Spela upp och ner, åttondelar.",
+    "Flytta till A-dur (börja band 2) och E-dur (börja band 9)."
+   ],
+   "ok": "Upp och ner på 100 BPM i tre tonarter."
+  },
+  {
+   "m": "mayer",
+   "id": "mayerstil-6",
+   "n": "Sexter på G- och e-strängen",
+   "min": 6,
+   "bpm": 60,
+   "src": "Premier Guitar (Curtis Mayfield)",
+   "tab": "e|-8--10--12--13--15--17-|\nB|-----------------------|\nG|-9--10--12--14--16--17-|\nD|-----------------------|\nA|-----------------------|\nE|-----------------------|",
+   "txt": [],
+   "how": [
+    "Två toner med en sträng emellan (B-strängen dämpas med fingret på G-strängen).",
+    "Samma band = stor sext, e-strängen ett band lägre = liten sext.",
+    "Plocka med plektrum på G och långfinger på e, eller båda med fingrarna.",
+    "Lägg sedan till en slide in från bandet under på varje sext."
+   ],
+   "ok": "Sexterna med slide in, i jämn takt på 80 BPM."
+  },
+  {
+   "m": "mayer",
+   "id": "mayerstil-7",
+   "n": "Mayfield-stötar",
+   "min": 5,
+   "bpm": 90,
+   "src": "Premier Guitar",
+   "tab": "e|-----|-----|\nB|-4/5-|-5/6-|\nG|-4/5-|-6/7-|\nD|-----|-----|\nA|-----|-----|\nE|-----|-----|",
+   "txt": [],
+   "how": [
+    "Korta terser på G- och B-strängen, slidade in från bandet under.",
+    "Spela dem på \"och\"-slagen över ett ackord som någon annan spelar, eller Jamspåret i Soul.",
+    "Släpp trycket direkt efter, det ska vara korta stötar."
+   ],
+   "ok": "Stötarna ligger stadigt i sextondelskänsla på 90 BPM."
+  },
+  {
+   "m": "mayer",
+   "id": "mayerstil-8",
+   "n": "Komp och fyllnad: Mayer-vampen",
+   "min": 10,
+   "bpm": 70,
+   "tool": "jam",
+   "ch": [
+    "G (barré)",
+    "C (A-form)"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Jamspåret: Pop eller Soul i G, tempo 70.",
+    "Takt 1–3: komp med tummen-över-grepp och delar av ackordet.",
+    "Takt 4: en kort fyllnad på 3–5 toner (terser, en hammer-on eller ett pentatoniskt lick) som slutar på ackordets ters.",
+    "Upprepa. Fyllnaden ska vara kort, kompet är huvudsaken."
+   ],
+   "ok": "Fyra varv där kompet aldrig stannar för fyllnaden."
+  },
+  {
+   "m": "farg",
+   "id": "farg-1",
+   "n": "Slash-ackord: basgången",
+   "min": 6,
+   "bpm": 70,
+   "ch": [
+    "C",
+    "G/B",
+    "Am",
+    "Am/G",
+    "F",
+    "C/E",
+    "Dm",
+    "G"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Snedstrecket betyder: ackordet till vänster, basen till höger. G/B är G-ackordet med B i basen.",
+    "Spela C – G/B – Am – Am/G – F – C/E – Dm – G, två slag var.",
+    "Lyssna på basen: den går ner steg för steg."
+   ],
+   "ok": "Basgången hörs tydligt, hela varvet på 80 BPM."
+  },
+  {
+   "m": "farg",
+   "id": "farg-2",
+   "n": "Sus, add9 och 6/9",
+   "min": 5,
+   "ch": [
+    "Cadd9",
+    "C6/9",
+    "Esus4",
+    "G6",
+    "D/F#"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Spela vanligt C, sedan Cadd9 och C6/9. Hör hur de blir ljusare.",
+    "E → Esus4 → E: spänning och lösning.",
+    "Byt ut vanliga ackord i en låt du kan mot färgversionerna."
+   ],
+   "ok": "Du väljer medvetet färgackord i en låt."
+  },
+  {
+   "m": "farg",
+   "id": "farg-3",
+   "n": "En finger i taget: maj7 → 7 → m7 → m7b5",
+   "min": 6,
+   "bpm": 60,
+   "src": "jazzguitar.be (metoden)",
+   "ch": [
+    "Cmaj7 (A-form)",
+    "C7 (A-form)",
+    "Cm7 (A-form)",
+    "Cm7b5"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Från Cmaj7: sänk septiman ett band → C7.",
+    "Sänk tersen ett band → Cm7.",
+    "Sänk kvinten ett band → Cm7b5.",
+    "Säg namnet högt vid varje byte. Gör samma sak med grundton på E-strängen."
+   ],
+   "ok": "Ett ackord per slag på 90 BPM, båda grundsträngarna."
+  },
+  {
+   "m": "farg",
+   "id": "farg-4",
+   "n": "Bluesens dominanter: 7, 9, 13, 7#9",
+   "min": 8,
+   "bpm": 90,
+   "ch": [
+    "C9",
+    "C13",
+    "A13",
+    "E7#9",
+    "E7b9"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "12-takters blues i shuffle (Jamspåret, Blues).",
+    "Första varvet: vanliga 7-ackord. Andra: 9-ackord. Tredje: 13. Fjärde: 7#9 (Hendrix-ackordet).",
+    "Samma progression, ny färg varje varv."
+   ],
+   "ok": "Fyra varv utan stopp, ett per färg."
+  },
+  {
+   "m": "farg",
+   "id": "farg-5",
+   "n": "Skalackord: ii–V–I",
+   "min": 8,
+   "bpm": 60,
+   "src": "jazz-guitar-licks.com (struktur), tempo egen rekommendation",
+   "ch": [
+    "Dm7 (skal5)",
+    "G7 (skal)",
+    "Cmaj7 (skal5)"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Skalackord har bara tre toner: grundton, ters och septima. Det är jazzens grund.",
+    "Dm7 (grundton på A-strängen) → G7 (grundton på E-strängen) → Cmaj7 (A-strängen).",
+    "Två slag på Dm7, två på G7, fyra på Cmaj7.",
+    "Flytta till nästa tonart i kvartcirkeln: F, Bb, Eb …"
+   ],
+   "ok": "Alla 12 tonarter i båda formerna på 120 BPM utan stopp."
+  },
+  {
+   "m": "farg",
+   "id": "farg-6",
+   "n": "Drop 2 på de fyra ljusa strängarna",
+   "min": 8,
+   "bpm": 60,
+   "src": "jazzguitarlessons.net (Drop 2-utmaningen), jazzguitar.be",
+   "ch": [
+    "Dm7 (drop 2)",
+    "G7 (drop 2)",
+    "Cmaj7 (drop 2)",
+    "Cmaj7 (drop 2, högt)"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Fyrstämmiga ackord på D-, G-, B- och e-strängen.",
+    "ii–V–I i C: Dm7 (band 10) → G7 (band 8–10) → Cmaj7 (band 8–9). Bara ett eller två fingrar flyttas.",
+    "Lär dig en ny form om dagen. Hela uppsättningen tar ungefär fyra veckor."
+   ],
+   "ok": "ii–V–I på tre ställen på halsen utan stopp."
+  },
+  {
+   "m": "farg",
+   "id": "farg-7",
+   "n": "Drop 2 och drop 3 med bas",
+   "min": 8,
+   "src": "jazzguitar.be",
+   "ch": [
+    "Cmaj7 (drop 2, A)",
+    "Dm7 (drop 2, A)",
+    "Gmaj7 (drop 2, E)",
+    "Gmaj7 (drop 3)",
+    "G7 (drop 3)",
+    "Gm7 (drop 3)",
+    "Gm7b5 (drop 3)",
+    "Gdim7 (drop 3)"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Drop 3 har grundtonen på tjocka E och hoppar över A-strängen. Låter fylligt, perfekt för jazzkomp.",
+    "Gå igenom G-ackorden: maj7 → 7 → m7 → m7b5 → dim7. Ett finger flyttas åt gången.",
+    "Drop 2 med grundton på A-strängen: Cmaj7 och Dm7.",
+    "En stränggrupp i taget, en ackordtyp i taget."
+   ],
+   "ok": "Alla fem typerna i drop 3 med grundton G och C."
+  },
+  {
+   "m": "farg",
+   "id": "farg-8",
+   "n": "Neo-soul: ii–V–I",
+   "min": 8,
+   "bpm": 65,
+   "ch": [
+    "Dm9",
+    "G13",
+    "Cmaj9"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Dm9 → G13 → Cmaj9, en takt var.",
+    "Spela mjukt med fingrarna eller tummen, gärna med lite slide in i ackorden.",
+    "Flytta till F, Bb och G."
+   ],
+   "ok": "Fyra tonarter, en takt per ackord, utan stopp."
+  },
+  {
+   "m": "farg",
+   "id": "farg-9",
+   "n": "Neo-soul-färger: m9, m11, maj9",
+   "min": 6,
+   "src": "MusicRadar (shell-substitution)",
+   "ch": [
+    "Am9",
+    "Am11",
+    "Cmaj9",
+    "Cm9"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Byt ut varje mollackord i en låt du kan mot m9 eller m11, och varje durackord mot maj9.",
+    "Lyssna på skillnaden. Vilka passar och vilka blir för mycket?"
+   ],
+   "ok": "En hel låt spelad med neo-soul-färger."
+  },
+  {
+   "m": "farg",
+   "id": "farg-10",
+   "n": "Ackordmelodi: första stegen",
+   "min": 10,
+   "src": "jazzguitar.be (metoden)",
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Välj en enkel melodi du kan nynna, till exempel Blinka lilla stjärna eller Gubben Noak.",
+    "Hitta melodin på e-strängen.",
+    "Lägg ett ackord under varje viktig ton så att melodin ligger överst (använd treklanger från modulen Treklanger).",
+    "Spela långsamt så att melodin hörs tydligast."
+   ],
+   "ok": "Melodin hörs tydligt överst i åtta takter."
+  },
+  {
+   "m": "lead",
+   "id": "lead-1",
+   "n": "Böjningar 1: träffa tonen",
+   "min": 6,
+   "src": "Guitar Player (böjningsprogressionen)",
+   "tab": "e|--------|----------|--------|----------|\nB|--------|-10--8b10-|--------|----------|\nG|-9--7b9-|----------|-9--8b9-|-10--7b10-|\nD|--------|----------|--------|----------|\nA|--------|----------|--------|----------|\nE|--------|----------|--------|----------|",
+   "txt": [],
+   "how": [
+    "Spela måltonen först, böj sedan till den: helton (2 band), halvton (1 band), 1½ ton (3 band).",
+    "Stötta ringfingret med lång- och pekfinger bakom.",
+    "Böj genom att vrida handleden, inte genom att trycka med fingret.",
+    "Spela måltonen igen efter böjningen och jämför."
+   ],
+   "ok": "10 av 10 böjningar exakt på tonen, alla tre storlekarna."
+  },
+  {
+   "m": "lead",
+   "id": "lead-2",
+   "n": "Böjningar 2: varje finger, släpp och förböj",
+   "min": 6,
+   "src": "Guitar Player",
+   "tab": "e|-------|--------|--------|-----|\nB|-------|--------|-8b10r8-|-7b9-|\nG|-7b9r7-|-7pb9r7-|--------|-----|\nD|-------|--------|--------|-----|\nA|-------|--------|--------|-----|\nE|-------|--------|--------|-----|",
+   "txt": [],
+   "how": [
+    "b = böj, r = släpp tillbaka, pb = förböj (böj utan att slå, slå sedan och släpp).",
+    "Böj med ringfinger, sedan långfinger, sedan pekfinger (dra nedåt med pekfingret).",
+    "Släpp tillbaka kontrollerat, inte bara låt den falla.",
+    "Förböjning: böj tyst till rätt höjd, slå, släpp. Kräver att du träffar höjden utan att höra den först."
+   ],
+   "ok": "Förböjningar som startar på rätt tonhöjd, 8 av 10."
+  },
+  {
+   "m": "lead",
+   "id": "lead-3",
+   "n": "Böjningar 3: unison och dubbelgrepp",
+   "min": 6,
+   "src": "Guitar Player, Guitar World (Mayer-stil)",
+   "tab": "e|-------|-----|------8-|\nB|-10----|-8---|-8------|\nG|-12b14-|-7b9-|-7b9----|\nD|-------|-----|--------|\nA|-------|-----|--------|\nE|-------|-----|--------|",
+   "txt": [],
+   "how": [
+    "Unisonböjning: spela B-strängen band 10 och G-strängen band 12 samtidigt, böj G-strängen tills de låter som en ton. Det \"svävar\" tills det är rätt.",
+    "Dubbelgreppsböjning: böj G-strängen medan B-strängen ligger still.",
+    "Kvartstonsböjning: böj bara lite på en ters, bluesens \"smutsiga\" ton."
+   ],
+   "ok": "Unisonböjningen blir ren, utan sväv, 8 av 10."
+  },
+  {
+   "m": "lead",
+   "id": "lead-4",
+   "n": "Vibrato i takt",
+   "min": 5,
+   "bpm": 60,
+   "tab": "",
+   "txt": [],
+   "how": [
+    "B-strängen band 8 med ringfingret, stöttat bakom.",
+    "Två gungningar per klick på 60. Sedan tre, sedan fyra.",
+    "Brett och långsamt (B.B. King), smalt och snabbt (Clapton). Gör båda.",
+    "Gör vibrato på slutet av en böjning: böj, håll, vibrera."
+   ],
+   "ok": "Jämnt vibrato i fyra tempon, och vibrato på en böjd ton."
+  },
+  {
+   "m": "lead",
+   "id": "lead-5",
+   "n": "Hastighetsskurar",
+   "min": 6,
+   "bpm": 60,
+   "src": "Premier Guitar (speed bursts)",
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Välj en kort figur, till exempel fyra toner ur pentatonikens läge 1.",
+    "Spela den i sextondelar i tre slag, och dubbelt så fort (trettiotvåondelar) på fjärde slaget.",
+    "Höj 5 BPM efter åtta rena varv.",
+    "Skurarna lär händerna snabba rörelser utan att du behöver hålla tempot länge."
+   ],
+   "ok": "Skurarna rena på ditt sextondelsrekord plus 10 BPM."
+  },
+  {
+   "m": "lead",
+   "id": "lead-6",
+   "n": "Plockrörelsen: byt sträng rent",
+   "min": 6,
+   "bpm": 60,
+   "src": "Troy Grady, Cracking the Code",
+   "tab": "e|----------5--8--5-----------5--8--5-|\nB|-5--8--5-----------5--8--5----------|\nG|------------------------------------|\nD|------------------------------------|\nA|------------------------------------|\nE|------------------------------------|",
+   "txt": [],
+   "how": [
+    "Sexsnotsfiguren går mellan två strängar. Med växelplock hamnar strängbytet ibland \"inuti\" strängarna.",
+    "Låt plektrumet lyfta lite ut från gitarren efter varje slag (en \"flyktsrörelse\"), så kommer det förbi nästa sträng.",
+    "Börja långsamt och titta på plektrumet."
+   ],
+   "ok": "Figuren ren i sextondelar på 100 BPM."
+  },
+  {
+   "m": "lead",
+   "id": "lead-7",
+   "n": "Legato: tre toner per sträng",
+   "min": 8,
+   "bpm": 60,
+   "src": "Premier Guitar (legato)",
+   "tab": "e|---------------------------------------------------------7--8h--10h-|\nB|---------------------------------------------6--8h--10h-------------|\nG|----------------------------------5--7h--9h-------------------------|\nD|-----------------------5--7h--9h------------------------------------|\nA|------------5--7h--8h-----------------------------------------------|\nE|-5--7h--8h----------------------------------------------------------|",
+   "txt": [],
+   "how": [
+    "A-moll, tre toner per sträng. Slå bara första tonen på varje sträng, hamra de andra två.",
+    "Byt sträng med en hammer-on \"från ingenstans\" när du blir säkrare (slå inte alls).",
+    "Slå första tonen mjukt så att volymen blir jämn. Tummen lågt bakom halsen.",
+    "Dämpa oanvända strängar med högerhandens handflata."
+   ],
+   "ok": "Uppåt i sextondelar på 90 BPM med jämn volym."
+  },
+  {
+   "m": "lead",
+   "id": "lead-8",
+   "n": "Hybridplock: plektrum och fingrar",
+   "min": 6,
+   "bpm": 70,
+   "src": "Guitar World (hybridplock-ordningen)",
+   "ch": [
+    "G",
+    "C"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Plektrum på basen, långfinger på B-strängen, ringfinger på e-strängen.",
+    "På G: bas (tjocka E) – B – e – B, åttondelar.",
+    "Sedan dubbelgrepp: plektrum på G-strängen, långfinger på e-strängen samtidigt, över en öppen bassträng.",
+    "Till sist banjorullning: plektrum G – lång B – ring e, om och om igen."
+   ],
+   "ok": "Banjorullningen jämn i trioler på 90 BPM."
+  },
+  {
+   "m": "lead",
+   "id": "lead-9",
+   "n": "Oktaver med strängöverhopp",
+   "min": 5,
+   "bpm": 70,
+   "src": "Rockschool grad 7 (oktaver)",
+   "tab": "e|-------------|-------------|\nB|-------------|-------------|\nG|-------------|-5--7--9--10-|\nD|-5--7--9--10-|-------------|\nA|-------------|-3--5--7--8--|\nE|-3--5--7--8--|-------------|",
+   "txt": [],
+   "how": [
+    "Pekfingret på den lägre tonen, ringfingret två band upp och två strängar upp. Strängen emellan dämpas av pekfingret.",
+    "Spela melodin i oktaver: G A B C på E/D-strängarna, sedan C D E F på A/G-strängarna.",
+    "Slå bara de två tonerna, inte strängen emellan."
+   ],
+   "ok": "Rena oktaver utan att mittensträngen låter, på 90 BPM."
+  },
+  {
+   "m": "lead",
+   "id": "lead-10",
+   "n": "Arpeggio: A-moll i ett läge",
+   "min": 6,
+   "bpm": 60,
+   "tab": "e|----------------------5--8-|\nB|-------------------5-------|\nG|-------------5--9----------|\nD|----------7----------------|\nA|-------7-------------------|\nE|-5--8----------------------|",
+   "txt": [],
+   "how": [
+    "Bara ackordets tre toner: A, C och E.",
+    "Spela uppåt och nedåt, en ton per klick.",
+    "Spela sedan arpeggiot över Am i Jamspåret och landa på A när ackordet börjar."
+   ],
+   "ok": "Arpeggiot upp och ner i åttondelar på 100 BPM."
+  },
+  {
+   "m": "lead",
+   "id": "lead-11",
+   "n": "Bind ihop lägena",
+   "min": 8,
+   "bpm": 70,
+   "tab": "e|--------------------------------------------10--12-|\nB|----------------------------------8--10/13---------|\nG|-------------------------7--9/10-------------------|\nD|-------------5--7--9/10----------------------------|\nA|-------5--7----------------------------------------|\nE|-5--8----------------------------------------------|",
+   "txt": [],
+   "how": [
+    "A-moll-pentatonik: börja i läge 1 (band 5) och glid upp till nästa läge på D-, G- och B-strängen.",
+    "Du rör dig diagonalt uppför halsen i stället för att stanna i en box.",
+    "Gör sedan samma sak nedåt."
+   ],
+   "ok": "Från band 5 till band 15 och tillbaka utan att stanna."
+  },
+  {
+   "m": "lead",
+   "id": "lead-12",
+   "n": "Spela över ackordbytena",
+   "min": 10,
+   "tool": "jam",
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Jamspåret: Blues i A, tempo 70.",
+    "A7: sikta på C# (G-strängen band 6). D7: sikta på F# (B-strängen band 7). E7: sikta på G# (D-strängen band 6).",
+    "Spela pentatoniskt men landa på ackordets ters precis när ackordet byts."
+   ],
+   "ok": "Två hela varv där varje byte landar på tersen."
+  },
+  {
+   "m": "lead",
+   "id": "lead-13",
+   "n": "Sweep: tre strängar",
+   "min": 6,
+   "bpm": 50,
+   "tab": "e|--------8--12--8--------|\nB|----10------------10----|\nG|-9--------------------9-|\nD|------------------------|\nA|------------------------|\nE|------------------------|",
+   "txt": [],
+   "how": [
+    "Ett drag nedåt över G, B och e. Ett drag uppåt tillbaka.",
+    "Lyft varje finger direkt efter tonen så att tonerna inte ringer ihop.",
+    "En ton per klick först, sedan trioler."
+   ],
+   "ok": "Rena trioler på 100 BPM."
+  },
+  {
+   "m": "lead",
+   "id": "lead-14",
+   "n": "Tapping",
+   "min": 6,
+   "bpm": 60,
+   "src": "Rockschool grad 6 (tapping och legato)",
+   "tab": "e|-12t--5--8--12t--5--8--12t--5--8-|\nB|---------------------------------|\nG|---------------------------------|\nD|---------------------------------|\nA|---------------------------------|\nE|---------------------------------|",
+   "txt": [],
+   "how": [
+    "t = slå med högerhandens pekfinger eller långfinger på band 12 och dra av det nedåt.",
+    "Pull-off till band 5, hammer-on till band 8.",
+    "Dämpa de andra strängarna med vänsterhanden."
+   ],
+   "ok": "Jämna trioler på 90 BPM."
+  },
+  {
+   "m": "rytm",
+   "id": "rytm-1",
+   "n": "Funkhanden: sextondelar som aldrig stannar",
+   "min": 5,
+   "bpm": 70,
+   "src": "Cory Wong i Guitar World (\"pick hand is the timekeeper\")",
+   "ch": [
+    "E7#9",
+    "C9"
+   ],
+   "tab": "",
+   "txt": [
+    "Räkna:  1 e och a 2 e och a 3 e och a 4 e och a",
+    "Hand:   N U  N  U N U  N  U N U  N  U N U  N  U"
+   ],
+   "how": [
+    "Handen går ned på 1 och \"och\", upp på \"e\" och \"a\". Hela tiden.",
+    "Dämpa strängarna med vänsterhanden så att varje slag blir ett \"tjick\".",
+    "Lyft sedan dämpningen bara på slag 1, så att ackordet låter där."
+   ],
+   "ok": "En minut jämna sextondelar på 90 BPM."
+  },
+  {
+   "m": "rytm",
+   "id": "rytm-2",
+   "n": "Flytta accenten",
+   "min": 6,
+   "bpm": 70,
+   "src": "Cory Wong i Guitar World",
+   "ch": [
+    "C9"
+   ],
+   "tab": "",
+   "txt": [
+    ">       >       >       >",
+    "1 e & a 2 e & a 3 e & a 4 e & a",
+    "  >       >       >       >",
+    "1 e & a 2 e & a 3 e & a 4 e & a"
+   ],
+   "how": [
+    "Alla slag dämpade utom ett per slag, som låter (accent, >).",
+    "Först accent på varje \"1\". Sedan på varje \"e\", sedan \"och\", sedan \"a\".",
+    "Svårast: flytta accenten ett steg framåt varje slag."
+   ],
+   "ok": "Accenten på alla fyra platserna utan att handen tappar takten, på 80 BPM."
+  },
+  {
+   "m": "rytm",
+   "id": "rytm-3",
+   "n": "Nile Rodgers-greppet",
+   "min": 6,
+   "bpm": 90,
+   "src": "Nile Rodgers via Cory Wong (Guitar World)",
+   "ch": [
+    "C9",
+    "Dm9"
+   ],
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Greppa hela ackordet men låt bara de ljusa strängarna låta, resten dämpas av fingrarna.",
+    "Sextondelsrörelse, accenter på några av \"e\" och \"a\".",
+    "Låt slag 2 och 4 vara tysta (dämpade) så att trummornas virvel får plats."
+   ],
+   "ok": "Ett groove på två takter som du kan hålla i två minuter."
+  },
+  {
+   "m": "rytm",
+   "id": "rytm-4",
+   "n": "Spökslag",
+   "min": 5,
+   "bpm": 80,
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Ett spökslag är ett dämpat slag som knappt hörs. Det fyller ut rytmen.",
+    "Spela ett ackord på 1 och 3, och lätta dämpade slag på allt annat.",
+    "Variera hur hårt: ackorden starkt, spökslagen svagt."
+   ],
+   "ok": "Tydlig skillnad mellan starka slag och spökslag i en minut."
+  },
+  {
+   "m": "rytm",
+   "id": "rytm-5",
+   "n": "Förskjutning",
+   "min": 5,
+   "bpm": 80,
+   "src": "Premier Guitar (förskjutning)",
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Ta ett riff eller kompmönster du kan.",
+    "Starta det på \"och\" efter 1 i stället för på 1.",
+    "Starta det sedan på \"a\" efter 1 (en sextondel före 2).",
+    "Behåll metronomen på 1 hela tiden och räkna högt."
+   ],
+   "ok": "Samma figur från tre startpunkter utan att du tappar var ettan är."
+  },
+  {
+   "m": "rytm",
+   "id": "rytm-6",
+   "n": "Shuffle, swing och raka",
+   "min": 5,
+   "bpm": 80,
+   "tool": "jam",
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Jamspåret: Blues (shuffle). Spela komp med shufflekänsla.",
+    "Byt till en rak stil och spela samma ackord rakt.",
+    "Spela sedan raka åttondelar över shuffle med flit, och lyssna hur fel det låter."
+   ],
+   "ok": "Du hör och spelar skillnaden direkt."
+  },
+  {
+   "m": "rytm",
+   "id": "rytm-7",
+   "n": "Udda taktarter: 5/4 och 7/8",
+   "min": 6,
+   "bpm": 70,
+   "ch": [
+    "Am",
+    "G"
+   ],
+   "tab": "",
+   "txt": [
+    "5/4:  1 2 3 | 1 2       (3+2)",
+    "7/8:  1 2 | 1 2 | 1 2 3   (2+2+3)"
+   ],
+   "how": [
+    "Ställ metronomen på 5 slag per takt. Räkna \"1 2 3 1 2\" och betona varje \"1\".",
+    "Spela Am i fem slag, G i fem slag.",
+    "7/8: ställ på 7 slag, räkna 2+2+3: \"1 2 1 2 1 2 3\"."
+   ],
+   "ok": "Fyra takter 5/4 och fyra takter 7/8 utan att tappa ettan."
+  },
+  {
+   "m": "rytm",
+   "id": "rytm-8",
+   "n": "Bakom eller före slaget",
+   "min": 5,
+   "bpm": 70,
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Spela åttondelar exakt på klicket.",
+    "Lägg dig medvetet lite efter klicket (avslappnat, \"laid back\"), sedan lite före (drivande).",
+    "Spela in och lyssna. Det är skillnaden mellan soul och punk."
+   ],
+   "ok": "Du kan välja var du lägger dig och höra det på inspelningen."
+  },
+  {
+   "m": "gehor",
+   "id": "gehor-1",
+   "n": "Hitta tonen i takt",
+   "min": 5,
+   "bpm": 60,
+   "src": "JustinGuitar (Find-A-Note)",
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Metronom 60. Välj en ton, till exempel C.",
+    "Hitta C på tjocka E-strängen på fyra klick, sedan på A-strängen, och så vidare till e-strängen.",
+    "Byt ton varje varv. Ordning: C, F, Bb, Eb, Ab, Db, Gb, B, E, A, D, G.",
+    "När det går: två klick per ton, sedan ett."
+   ],
+   "ok": "Valfri ton på alla sex strängar, ett klick per sträng på 60 BPM."
+  },
+  {
+   "m": "gehor",
+   "id": "gehor-2",
+   "n": "Oktavformerna",
+   "min": 5,
+   "tab": "",
+   "txt": [
+    "E-sträng → D-sträng: två band upp",
+    "A-sträng → G-sträng: två band upp",
+    "D-sträng → B-sträng: tre band upp",
+    "G-sträng → e-sträng: tre band upp"
+   ],
+   "how": [
+    "En ton finns alltid två strängar upp, några band högre.",
+    "Spela A på E-strängen band 5, och hitta oktaven på D-strängen band 7.",
+    "Gör samma sak för alla strängpar enligt regeln ovan (B-strängen kräver ett band extra)."
+   ],
+   "ok": "Du hittar oktaven till vilken ton som helst direkt."
+  },
+  {
+   "m": "gehor",
+   "id": "gehor-3",
+   "n": "Funktionellt gehör",
+   "min": 10,
+   "tool": "gehor",
+   "src": "Functional Ear Trainer-metoden",
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Öppna Gehörsträningen och välj Skalsteg.",
+    "Du hör en kadens (C–F–G–C i en slumpad tonart) som visar var \"hemma\" är, sedan en ton.",
+    "Svara vilket skalsteg tonen är (1–7). Nivå 1 har bara steg 1–4.",
+    "Sjung tonen och gå steg för steg tillbaka till 1 i huvudet innan du svarar."
+   ],
+   "ok": "90 % rätt två dagar i rad, sedan nästa nivå."
+  },
+  {
+   "m": "gehor",
+   "id": "gehor-4",
+   "n": "Hör progressionen",
+   "min": 8,
+   "tool": "gehor",
+   "src": "RSL gehörsprov grad 5–8 (harmoniskt minne)",
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Gehörsträningen: välj Progression.",
+    "Du hör fyra ackord. Vilken progression var det?",
+    "Lyssna efter basen: går den upp eller ner? Kommer V före I?"
+   ],
+   "ok": "8 av 10 rätt."
+  },
+  {
+   "m": "gehor",
+   "id": "gehor-5",
+   "n": "Transkribera en fras",
+   "min": 15,
+   "tool": "transkribera",
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Öppna Transkribering och ladda en låt från din dator.",
+    "Markera en fras på 2–4 sekunder med A och B.",
+    "Sänk hastigheten till 70 %. Lyssna tills du kan nynna frasen.",
+    "Hitta första tonen på gitarren, sedan nästa. Skriv ner i tabb.",
+    "Höj hastigheten när du kan spela med."
+   ],
+   "ok": "Frasen spelad med originalet i 100 %."
+  },
+  {
+   "m": "gehor",
+   "id": "gehor-6",
+   "n": "Melodiminne: två takter",
+   "min": 6,
+   "tool": "jam",
+   "src": "RSL gehörsprov (melodiminne)",
+   "tab": "",
+   "txt": [],
+   "how": [
+    "Jamspåret i A-moll. Spela en tvåtakters fras med 3–5 toner ur pentatoniken.",
+    "Vänta två takter och spela exakt samma fras igen, utan att titta.",
+    "Svårare: nynna en fras först, spela den sedan."
+   ],
+   "ok": "Fem fraser i rad som blir exakt likadana."
+  }
+ ]
+}

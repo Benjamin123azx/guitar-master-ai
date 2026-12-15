@@ -15,3 +15,5 @@ export * from './gamification';
 export * from './backing';
 export * from './technique';
 export * from './plan';
+export * from './ear';
+export * from './latency';

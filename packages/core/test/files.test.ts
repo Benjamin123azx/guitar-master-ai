@@ -63,7 +63,7 @@ describe('personlig plan', () => {
     const ss = [{ date: '2026-12-14T10:00:00Z', metrics: { timing: 90, vibrato: 40 } }, { date: '2026-12-13T10:00:00Z', metrics: { vibrato: 50 } }];
     expect(weakest(ss, today)[0]).toEqual({ metric: 'vibrato', avg: 45 });
     const plan = dailyPlan(ss, 30, today);
-    expect(plan[1].exerciseId).toBe('vib-1');
+    expect(EXERCISES.find((e) => e.id === plan[1].exerciseId)?.metrics).toContain('vibrato');
     expect(plan[1].reason).toMatch(/vibrato ligger på 45/);
     expect(plan.reduce((a, p) => a + p.minutes, 0)).toBeGreaterThanOrEqual(30);
   });
