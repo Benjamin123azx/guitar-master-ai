@@ -52,7 +52,7 @@ Läs mer: [Arkitektur](docs/ARKITEKTUR.md) · [Databas](docs/DATABAS.md) · [UI-
 ## Tester
 
 ```bash
-npm test                                  # kärnan (28 tester) + server (hoppas över utan databas)
+npm test                                  # kärnan (44 tester) + server (hoppas över utan databas)
 TEST_DATABASE_URL=postgres://gma:gma@localhost:5432/gma_test npm test   # servern mot riktig PostgreSQL
 npm run typecheck
 ```
@@ -64,4 +64,6 @@ npm run typecheck
 - **Ljud-till-tab** fungerar för en ton i taget (solon, melodier), inte för ackord eller färdigmixade låtar.
 - **Ljudmotorn** är fysisk modellering (Karplus-Strong): exakt tonhöjd och tydliga skillnader mellan gitarrerna, men inte studiokvalitet. Samplingar är planerade.
 - **Topplistan** kräver konto och fler användare på samma server.
+- **Fördröjningskalibreringen** är testad mot syntetiska inspelningar (under 1 ms fel). Den automatiska mätningen kräver högtalare; med hörlurar används knackning, som är mindre exakt.
+- **Ackord-, rytm- och gehörsövningar** analyseras inte automatiskt (mikrofonanalysen är enstämmig). Du följer stegen, tar tid och bockar av.
 - **3D-halsen** är i version 1 en lutningsbar perspektivvy; en riktig WebGL-hals är planerad.

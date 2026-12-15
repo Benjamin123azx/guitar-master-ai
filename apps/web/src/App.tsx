@@ -10,6 +10,7 @@ const Tuner = L(() => import('./modules/Tuner'), 'Tuner');
 const Chords = L(() => import('./modules/Chords'), 'Chords');
 const Scales = L(() => import('./modules/Scales'), 'Scales');
 const Technique = L(() => import('./modules/Technique'), 'Technique');
+const Ear = L(() => import('./modules/Ear'), 'Ear');
 const Coach = L(() => import('./modules/Coach'), 'Coach');
 const SoloTrainer = L(() => import('./modules/SoloTrainer'), 'SoloTrainer');
 const Mayer = L(() => import('./modules/Mayer'), 'Mayer');
@@ -38,6 +39,7 @@ export function App() {
             <Route path="/ackord" element={<Chords />} />
             <Route path="/skalor" element={<Scales />} />
             <Route path="/teknik" element={<Technique />} />
+            <Route path="/gehor" element={<Ear />} />
             <Route path="/coach" element={<Coach />} />
             <Route path="/solo" element={<SoloTrainer />} />
             <Route path="/mayer" element={<Mayer />} />

@@ -1,7 +1,7 @@
 /** Spelar in en tagning med metronom (inräkning en takt) och analyserar den. */
 import { click } from '../audio/engine';
 import { Sequencer } from '../audio/scheduler';
-import { openMic, record, releaseMic, roundTrip } from './mic';
+import { openMic, record, releaseMic, latency } from './mic';
 import { analyze, type Analysis } from './analyze';
 
 export interface TakeResult { analysis: Analysis; gridStart: number }
@@ -13,7 +13,7 @@ export async function recordTake(bpm: number, bars: number, onState: (s: string)
     const seq = new Sequencer(ev, total * beat); const rec = await record(mic);
     seq.play(0.15);
     // klicket hörs först efter utgångens fördröjning och ditt spel når inspelningen efter ingångens fördröjning
-    const gridStart = seq.startTime + beats * beat + roundTrip(mic);
+    const gridStart = seq.startTime + beats * beat + latency(mic);
     onState('Inräkning ...');
     await wait((beats * beat + 0.15) * 1000); onState('Spela nu!');
     await wait(bars * beats * beat * 1000 + 300);

@@ -31,6 +31,9 @@ erDiagram
 | `songs` | användarens importerade låtar | `source_type`, `bpm`, `tuning`, `notes` jsonb, `is_reference` |
 | `performances` | betygsatta framföranden | `total`, `parts` jsonb (sex delbetyg), `level`, `speed`, takter |
 | `weekly_leaderboard` (vy) | XP senaste 7 dagarna | bara användare som valt att synas |
+| `sync_records` (002) | allt annat som synkas: låtar, spelningar, mål, tempon, avbockningar, inställningar, gehör | `(user_id, kind, id)`, `data` jsonb, `deleted` (gravsten), `updated_at`, `sync_seq` |
+
+Migrering `002_sync.sql` lägger också till `metrics` jsonb, `updated_at` och `sync_seq` på `practice_sessions`, och sekvensen `sync_seq` som alla synkade rader delar.
 
 ## Designval
 
@@ -40,6 +43,8 @@ erDiagram
 - **Låtarnas toner som jsonb**: läses alltid hela, sällan delvis. Max 20 000 toner per låt valideras i API:t.
 - **CHECK-villkor** på alla intervall (minuter 0–600, BPM 20–400, betyg 0–100) så att felaktig data stoppas även om API:t skulle missa.
 - **ON DELETE CASCADE** från `users`: tar man bort ett konto försvinner all data (GDPR).
+
+- **Synk med stigande nummer** i stället för tidsstämplar: en enhet frågar "allt efter nummer N" och kan inte missa något på grund av klockor som går fel. Tidsstämplarna används bara för att avgöra vilken ändring som vinner.
 
 ## Skala upp
 

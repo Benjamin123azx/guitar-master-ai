@@ -4,6 +4,7 @@
  * Webbläsarens brusreducering stängs av, den förstör tonhöjd och dynamik.
  */
 import { audio } from '../audio/engine';
+import { latencySetting } from './store';
 
 export interface Mic { stream: MediaStream; source: MediaStreamAudioSourceNode; analyser: AnalyserNode; sr: number; close: () => void }
 let shared: Mic | null = null; let users = 0;
@@ -56,3 +57,5 @@ export function roundTrip(mic: Mic): number {
   const c = audio(); const inLat = (mic.stream.getAudioTracks()[0]?.getSettings() as { latency?: number }).latency ?? 0;
   return (c.outputLatency || 0) + (c.baseLatency || 0) + inLat;
 }
+/** Fördröjningen som används för timing: din kalibrering om du gjort en, annars webbläsarens uppskattning. */
+export function latency(mic: Mic): number { const l = latencySetting(); return l ? l.ms / 1000 : roundTrip(mic) }

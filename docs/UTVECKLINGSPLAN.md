@@ -22,17 +22,18 @@ Appen byggs i etapper. Varje etapp ger en version som går att använda och test
 - [x] Server: konton, pass, mått, mål, prestationer, låtar, framföranden, topplista; 7 integrationstester mot PostgreSQL
 - [x] Mörkt och ljust tema, mobil och dator, svenska med förklarade termer
 
-## Etapp 2: Mer innehåll och synk (ca 2 veckor)
+## Etapp 2: Mer innehåll och synk (klar utom två punkter)
 
-- Fler övningar: minst 4 per teknik (50+), plus Guras moduler (barré, treklanger, rytm, gehör) porterade som data i `core/technique.ts`
-- Rytmträning: strumming-mönster med analys av anslagsriktning och jämnhet
-- Gehörsträning: intervall, ackordtyper, skalsteg
-- Hämta pass och låtar från servern vid inloggning (synk åt båda hållen, konflikter: senaste vinner per pass-id)
-- Latenskalibrering: användaren knackar till klicket 8 gånger, medelvärdet sparas och dras av
-- Låtar i IndexedDB i stället för localStorage (större filer)
-- Guitar Pro: tempoändringar, flera röster, notvisning med alphaTab i solotränaren
-- PWA: installera på mobilen, fungera offline
-- **Klart när**: 50 övningar, synk mellan två webbläsare, latens under 10 ms fel efter kalibrering
+- [x] Fler övningar: 109 st. Minst 4 per teknik (48 teknikövningar, varav 34 nya) plus Guras sju programmoduler (barré, treklanger, Mayer- och Hendrixstil, färgackord, lead, rytm, gehör, 61 övningar) porterade som data (`core/program.json`) med 81 ackordgrepp
+- [x] Guidade övningar (ackord, rytm, gehör): tidtagare, logga pass, bocka av "Klart när"
+- [x] Gehörsträning: intervall, ackordtyper, skalsteg, progressioner, tre nivåer som låses upp (`core/ear.ts`, `/gehor`)
+- [x] Synk åt båda hållen (`POST /api/sync`, migrering 002): pass, tempon, avbockningar, mål, låtar, spelningar, inställningar, gehör. Senaste vinner per id, gravstenar för borttaget
+- [x] Latenskalibrering: automatisk (högtalare till mikrofon, 8 klick) eller knackning (12 klick), median utan avvikare (`core/latency.ts`)
+- [x] Låtar i IndexedDB, flyttas automatiskt från localStorage
+- [x] PWA: installera på mobilen, startar offline efter första besöket
+- [ ] Rytmträning med analys av anslagsriktning (ned/upp) och jämnhet. Flyttad till etapp 4: kräver flerstämmig analys och tester med riktiga inspelningar
+- [ ] Guitar Pro: tempoändringar, flera röster, notvisning med alphaTab. Flyttad till etapp 3
+- **Klart när** (uppfyllt): 50+ övningar (109), synk mellan två webbläsare (testat i Playwright med två separata webbläsarprofiler mot riktig server och PostgreSQL), latens under 10 ms fel efter kalibrering (under 1 ms i test med syntetiska inspelningar)
 
 ## Etapp 3: Realistiskt ljud (ca 2–3 veckor)
 
