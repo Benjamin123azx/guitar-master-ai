@@ -1,0 +1,16 @@
+{
+  "name": "guitar-master-ai",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Gitarrträningsapp: stämmare, ackord, skalor, teknik, AI-coach, solotränare och statistik.",
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "dev": "npm run dev -w @gma/web",
+    "dev:server": "npm run dev -w @gma/server",
+    "build": "npm run build -w @gma/core && npm run build -w @gma/server && npm run build -w @gma/web",
+    "test": "npm test -w @gma/core && npm test -w @gma/server",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "db:migrate": "npm run migrate -w @gma/server"
+  },
+  "engines": { "node": ">=20" }
+}

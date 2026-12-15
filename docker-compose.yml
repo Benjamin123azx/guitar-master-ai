@@ -1,0 +1,26 @@
+# Lokalt: `docker compose up db` för bara databasen, eller `docker compose up` för allt.
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: gma
+      POSTGRES_PASSWORD: gma
+      POSTGRES_DB: gma
+    ports: ["5432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U gma"]
+      interval: 3s
+      retries: 20
+  app:
+    build: .
+    depends_on:
+      db: { condition: service_healthy }
+    environment:
+      DATABASE_URL: postgres://gma:gma@db:5432/gma
+      JWT_SECRET: ${JWT_SECRET:-byt-mig-till-en-lang-slumpmassig-strang}
+      CORS_ORIGIN: http://localhost:3001
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    ports: ["3001:3001"]
+volumes:
+  pgdata:

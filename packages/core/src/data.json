@@ -1,0 +1,1144 @@
+{
+ "scales": [
+  {
+   "id": "moll-pentatonisk",
+   "name": "Moll-pentatonisk",
+   "en": "Minor pentatonic",
+   "intervals": [
+    0,
+    3,
+    5,
+    7,
+    10
+   ],
+   "family": "pent",
+   "genres": [
+    "rock",
+    "blues",
+    "metal",
+    "funk",
+    "pop",
+    "rnb",
+    "reggae",
+    "country"
+   ],
+   "chords": "m, m7, power chords (5), och dominant-7 i blues",
+   "desc": "Gitarrens viktigaste skala. Fem toner utan halvtonssteg, så nästan inget låter fel över mollackord och blues. Grunden för otaliga riff och solon.",
+   "tip": "Börja med läge 1: grundtonen på E-strängen under pekfingret, fingrarna 1 och 4 på E-strängarna. Böj b3 en kvarts ton uppåt för klassiskt bluessound.",
+   "level": 1
+  },
+  {
+   "id": "dur-pentatonisk",
+   "name": "Dur-pentatonisk",
+   "en": "Major pentatonic",
+   "intervals": [
+    0,
+    2,
+    4,
+    7,
+    9
+   ],
+   "family": "pent",
+   "genres": [
+    "country",
+    "pop",
+    "rock",
+    "blues",
+    "folk",
+    "rnb",
+    "reggae"
+   ],
+   "chords": "dur, 6, add9, dominant-7",
+   "desc": "Glad och öppen. Samma fem former som moll-pentatoniskt, bara att grundtonen ligger på ett annat ställe: A-moll pentatoniskt har samma toner som C-dur pentatoniskt.",
+   "tip": "Ta din moll-pentatoniska box och flytta den tre band nedåt, så blir den dur-pentatonisk i samma tonart. Klassiskt countryknep och Allman Brothers-sound.",
+   "level": 1
+  },
+  {
+   "id": "bluesskala",
+   "name": "Bluesskala",
+   "en": "Blues scale (minor)",
+   "intervals": [
+    0,
+    3,
+    5,
+    6,
+    7,
+    10
+   ],
+   "family": "pent",
+   "genres": [
+    "blues",
+    "rock",
+    "metal",
+    "funk",
+    "jazz",
+    "rnb"
+   ],
+   "chords": "m7, dominant-7 (blues), power chords",
+   "desc": "Moll-pentatoniskt plus den blå tonen b5. Den ger det gnissliga, klagande bluessoundet.",
+   "tip": "Använd b5 som passage-ton mellan 4 och 5 (eller tvärtom) och stanna sällan på den. Den blå tonen är markerad i turkos.",
+   "level": 1
+  },
+  {
+   "id": "dur-blues",
+   "name": "Dur-blues",
+   "en": "Major blues",
+   "intervals": [
+    0,
+    2,
+    3,
+    4,
+    7,
+    9
+   ],
+   "family": "pent",
+   "genres": [
+    "country",
+    "blues",
+    "rock",
+    "rnb"
+   ],
+   "chords": "dur, dominant-7",
+   "desc": "Dur-pentatoniskt plus b3, som man gärna slidar eller böjer upp till 3. Hörs överallt i country, rock'n'roll och soul.",
+   "tip": "Spela b3 och dra den genast till 3 med en hammer-on eller slide. Den lilla krocken är själva poängen.",
+   "level": 2
+  },
+  {
+   "id": "dominant-pentatonisk",
+   "name": "Dominant-pentatonisk",
+   "en": "Dominant pentatonic",
+   "intervals": [
+    0,
+    2,
+    4,
+    7,
+    10
+   ],
+   "family": "pent",
+   "genres": [
+    "blues",
+    "country",
+    "rock",
+    "funk"
+   ],
+   "chords": "dominant-7, 9",
+   "desc": "Dur-pentatoniskt med b7 i stället för 6. Låter som mixolydisk men utan de svåra tonerna, perfekt över 7-ackord i en blues.",
+   "tip": "Växla mellan den här och moll-pentatoniskt i samma tonart under en blues, så får du både ljust och mörkt.",
+   "level": 2
+  },
+  {
+   "id": "sus-pentatonisk",
+   "name": "Sus-pentatonisk",
+   "en": "Suspended / Egyptian pentatonic",
+   "intervals": [
+    0,
+    2,
+    5,
+    7,
+    10
+   ],
+   "family": "pent",
+   "genres": [
+    "folk",
+    "rock",
+    "film",
+    "fusion"
+   ],
+   "chords": "sus2, sus4, 7sus4",
+   "desc": "Pentatonisk utan ters, alltså varken dur eller moll. Låter öppen, keltisk och lite mystisk.",
+   "tip": "Bra när du inte vet om låten är i dur eller moll: den krockar sällan.",
+   "level": 2
+  },
+  {
+   "id": "jonisk",
+   "name": "Durskala (jonisk)",
+   "en": "Major scale / Ionian",
+   "intervals": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "family": "mode",
+   "genres": [
+    "pop",
+    "rock",
+    "country",
+    "folk",
+    "klassiskt",
+    "film",
+    "rnb"
+   ],
+   "chords": "maj7, dur, add9",
+   "desc": "Do-re-mi. Grunden för nästan all västerländsk harmonik. Alla kyrkotonarter är samma toner med en annan grundton.",
+   "tip": "Lär dig durskalan med tre toner per sträng, sedan är alla sju kyrkotonarter samma former med en ny startpunkt.",
+   "level": 1
+  },
+  {
+   "id": "dorisk",
+   "name": "Dorisk",
+   "en": "Dorian",
+   "intervals": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    9,
+    10
+   ],
+   "family": "mode",
+   "genres": [
+    "funk",
+    "jazz",
+    "rock",
+    "fusion",
+    "latin",
+    "rnb",
+    "reggae",
+    "folk"
+   ],
+   "chords": "m7, m9, m6",
+   "desc": "Moll med en ljus stor sext. Funkig och jazzig; standard för solon över ett ensamt moll7-ackord. Santana och mycket funk bygger på den.",
+   "tip": "Ta moll-pentatoniskt och lägg till 2 och 6. Tonen 6 är doriskt hjärta, landa på den över mollackordet.",
+   "level": 2
+  },
+  {
+   "id": "frygisk",
+   "name": "Frygisk",
+   "en": "Phrygian",
+   "intervals": [
+    0,
+    1,
+    3,
+    5,
+    7,
+    8,
+    10
+   ],
+   "family": "mode",
+   "genres": [
+    "metal",
+    "flamenco",
+    "film",
+    "latin"
+   ],
+   "chords": "m, m7, power chords med b2-riff",
+   "desc": "Moll med en lillsekund (b2) som ger mörk, spansk eller hotfull känsla. Supervanlig i metal-riff som pendlar mellan band 0 och 1 på E-strängen.",
+   "tip": "Pröva riffet E-strängen 0-1-0 med palm mute. Det är frygiskt i sin enklaste form.",
+   "level": 2
+  },
+  {
+   "id": "lydisk",
+   "name": "Lydisk",
+   "en": "Lydian",
+   "intervals": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    9,
+    11
+   ],
+   "family": "mode",
+   "genres": [
+    "film",
+    "fusion",
+    "pop",
+    "rock",
+    "jazz"
+   ],
+   "chords": "maj7, maj7#11, dur",
+   "desc": "Dur med höjd kvart (#4). Drömsk och svävande; älskad av Satriani och Vai och i filmmusik.",
+   "tip": "Lägg tyngd på #4 över ett durackord, det är tonen som gör det lydiskt.",
+   "level": 2
+  },
+  {
+   "id": "mixolydisk",
+   "name": "Mixolydisk",
+   "en": "Mixolydian",
+   "intervals": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    10
+   ],
+   "family": "mode",
+   "genres": [
+    "blues",
+    "rock",
+    "country",
+    "funk",
+    "latin",
+    "folk"
+   ],
+   "chords": "dominant-7, 9, 13, dur",
+   "desc": "Dur med sänkt sjua (b7). Låter som klassisk rock och bluesrock och passar perfekt över 7-ackord.",
+   "tip": "Mixolydisk = dur-pentatoniskt + 4 + b7. Blanda den med bluesskalan i samma tonart.",
+   "level": 2
+  },
+  {
+   "id": "eolisk",
+   "name": "Naturlig moll (eolisk)",
+   "en": "Natural minor / Aeolian",
+   "intervals": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    10
+   ],
+   "family": "mode",
+   "genres": [
+    "rock",
+    "metal",
+    "pop",
+    "klassiskt",
+    "folk",
+    "film",
+    "reggae"
+   ],
+   "chords": "m, m7, m9",
+   "desc": "Vanlig moll. Sorglig och episk; standard i metal, ballader och pop i moll.",
+   "tip": "Naturlig moll = moll-pentatoniskt + 2 + b6. Tonen b6 ger det melankoliska.",
+   "level": 1
+  },
+  {
+   "id": "lokrisk",
+   "name": "Lokrisk",
+   "en": "Locrian",
+   "intervals": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    8,
+    10
+   ],
+   "family": "mode",
+   "genres": [
+    "metal",
+    "jazz"
+   ],
+   "chords": "m7b5 (halvförminskat)",
+   "desc": "Den mest instabila: både b2 och b5. Används över halvförminskade ackord i jazz och i tunga, dissonanta metal-riff.",
+   "tip": "Sällan en hel låts skala. Tänk på den som färgen över ett enda m7b5-ackord.",
+   "level": 3
+  },
+  {
+   "id": "harmonisk-moll",
+   "name": "Harmonisk moll",
+   "en": "Harmonic minor",
+   "intervals": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    11
+   ],
+   "family": "moll",
+   "genres": [
+    "metal",
+    "klassiskt",
+    "latin",
+    "gypsy",
+    "film",
+    "orient"
+   ],
+   "chords": "m(maj7), m, och dominanten V7",
+   "desc": "Naturlig moll med stor sjua. Steget b6 till 7 är en och en halv ton och ger det neoklassiska metal-soundet (Malmsteen) och klassisk dramatik.",
+   "tip": "Spela den över V7-ackordet i moll (i A-moll: E7). Där låter den som mest.",
+   "level": 2
+  },
+  {
+   "id": "melodisk-moll",
+   "name": "Melodisk moll (jazzmoll)",
+   "en": "Melodic minor",
+   "intervals": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "family": "moll",
+   "genres": [
+    "jazz",
+    "fusion",
+    "klassiskt",
+    "film"
+   ],
+   "chords": "m(maj7), m6",
+   "desc": "Moll med stor sext och stor sjua. Moderskala för många jazzskalor, bland annat lydisk dominant och den altererade skalan.",
+   "tip": "Tänk \"dur med b3\". Över m6 och m(maj7) låter den sofistikerad direkt.",
+   "level": 3
+  },
+  {
+   "id": "frygisk-dominant",
+   "name": "Frygisk dominant",
+   "en": "Phrygian dominant / Spanish",
+   "intervals": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8,
+    10
+   ],
+   "family": "moll",
+   "genres": [
+    "flamenco",
+    "metal",
+    "orient",
+    "latin",
+    "gypsy"
+   ],
+   "chords": "dur, 7, 7b9",
+   "desc": "Femte läget av harmonisk moll. Spansk och orientalisk; kärnan i flamenco och i mycket metal.",
+   "tip": "I flamenco i E: pendla E-dur, F-dur, G-dur, F-dur och spela den här skalan från E över alltihop.",
+   "level": 2
+  },
+  {
+   "id": "lydisk-dominant",
+   "name": "Lydisk dominant",
+   "en": "Lydian dominant",
+   "intervals": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    9,
+    10
+   ],
+   "family": "moll",
+   "genres": [
+    "jazz",
+    "fusion",
+    "film"
+   ],
+   "chords": "7#11, 9#11, 13#11",
+   "desc": "Mixolydisk med #4. Fjärde läget av melodisk moll; ljus men kryddig över dominantackord.",
+   "tip": "Använd över dominantackord som inte löser upp sig, till exempel bII7 eller IV7 i en blues.",
+   "level": 3
+  },
+  {
+   "id": "altererad",
+   "name": "Altererad (superlokrisk)",
+   "en": "Altered scale",
+   "intervals": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ],
+   "family": "moll",
+   "genres": [
+    "jazz",
+    "fusion"
+   ],
+   "chords": "7alt, 7b9#5, 7#9",
+   "desc": "Sjunde läget av melodisk moll. Maximal spänning över dominantackord som ska lösas upp till grundackordet (V7alt till I).",
+   "tip": "Spela melodisk moll ett halvt tonsteg över ackordets grundton: G7alt = Ab melodisk moll.",
+   "level": 3
+  },
+  {
+   "id": "neapolitansk-moll",
+   "name": "Neapolitansk moll",
+   "en": "Neapolitan minor",
+   "intervals": [
+    0,
+    1,
+    3,
+    5,
+    7,
+    8,
+    11
+   ],
+   "family": "moll",
+   "genres": [
+    "klassiskt",
+    "metal"
+   ],
+   "chords": "m, m(maj7)",
+   "desc": "Harmonisk moll med b2. Mörk, barock och dramatisk; används i neoklassisk metal.",
+   "tip": "Prova den där du annars skulle använda harmonisk moll, för en ännu mörkare färg.",
+   "level": 3
+  },
+  {
+   "id": "ungersk-moll",
+   "name": "Ungersk moll",
+   "en": "Hungarian minor",
+   "intervals": [
+    0,
+    2,
+    3,
+    6,
+    7,
+    8,
+    11
+   ],
+   "family": "exo",
+   "genres": [
+    "metal",
+    "gypsy",
+    "klassiskt",
+    "orient",
+    "film"
+   ],
+   "chords": "m(maj7), m",
+   "desc": "Harmonisk moll med #4. Två stora kliv (b3 till #4 och b6 till 7) ger ett dramatiskt östeuropeiskt sound.",
+   "tip": "Låt melodierna glida över de två stora klivens toner, där sitter karaktären.",
+   "level": 3
+  },
+  {
+   "id": "dubbel-harmonisk",
+   "name": "Dubbel harmonisk (arabisk)",
+   "en": "Double harmonic / Byzantine",
+   "intervals": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8,
+    11
+   ],
+   "family": "exo",
+   "genres": [
+    "orient",
+    "surf",
+    "metal",
+    "film"
+   ],
+   "chords": "dur, maj7",
+   "desc": "Två steg på en och en halv ton. Låter arabiskt och bysantinskt; hörs i surfrock och orientalisk metal.",
+   "tip": "Spela den långsamt med vibrato och slides, den lever på ornamentik.",
+   "level": 3
+  },
+  {
+   "id": "hirajoshi",
+   "name": "Hirajoshi",
+   "en": "Hirajoshi (Japanese)",
+   "intervals": [
+    0,
+    2,
+    3,
+    7,
+    8
+   ],
+   "family": "exo",
+   "genres": [
+    "asien",
+    "metal",
+    "film"
+   ],
+   "chords": "m, madd9",
+   "desc": "Japansk pentatonisk skala med halvtonssteg. Låter österländsk och mystisk.",
+   "tip": "Spelas med samma två-toner-per-sträng-tänk som vanlig pentatonik.",
+   "level": 2
+  },
+  {
+   "id": "in-sen",
+   "name": "In-sen",
+   "en": "In-sen (Japanese)",
+   "intervals": [
+    0,
+    1,
+    5,
+    7,
+    10
+   ],
+   "family": "exo",
+   "genres": [
+    "asien",
+    "metal",
+    "film"
+   ],
+   "chords": "7sus4, sus4",
+   "desc": "Japansk skala med b2 och ingen ters. Mörk och spänningsfylld.",
+   "tip": "Fungerar fint i metal-intron och atmosfäriska partier.",
+   "level": 2
+  },
+  {
+   "id": "helton",
+   "name": "Heltonsskala",
+   "en": "Whole tone",
+   "intervals": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10
+   ],
+   "family": "sym",
+   "genres": [
+    "jazz",
+    "film",
+    "fusion"
+   ],
+   "chords": "7#5, aug, 9#11",
+   "desc": "Bara heltonssteg, sex toner. Drömsk och svävande. Symmetrisk: formen upprepas varannat band.",
+   "tip": "Det finns bara två heltonsskalor. Spela över förstärkta ackord och 7#5.",
+   "level": 3
+  },
+  {
+   "id": "dim-ht",
+   "name": "Förminskad (halvton-helton)",
+   "en": "Half-whole diminished",
+   "intervals": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10
+   ],
+   "family": "sym",
+   "genres": [
+    "jazz",
+    "metal",
+    "fusion"
+   ],
+   "chords": "7b9, 13b9",
+   "desc": "Växlar halvton och helton. Över dominant-7b9-ackord i jazz och i snabba metal-licks. Formen upprepas var tredje band.",
+   "tip": "Varje form flyttad tre band ger samma skala. Det finns bara tre förminskade skalor.",
+   "level": 3
+  },
+  {
+   "id": "dim-hh",
+   "name": "Förminskad (helton-halvton)",
+   "en": "Whole-half diminished",
+   "intervals": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    8,
+    9,
+    11
+   ],
+   "family": "sym",
+   "genres": [
+    "jazz",
+    "metal",
+    "film"
+   ],
+   "chords": "dim7",
+   "desc": "Växlar helton och halvton. Används över förminskade ackord (dim7).",
+   "tip": "Samma toner som halvton-helton-skalan, bara med start på annan ton.",
+   "level": 3
+  },
+  {
+   "id": "bebop-dominant",
+   "name": "Bebop dominant",
+   "en": "Bebop dominant",
+   "intervals": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    10,
+    11
+   ],
+   "family": "sym",
+   "genres": [
+    "jazz",
+    "gypsy"
+   ],
+   "chords": "dominant-7",
+   "desc": "Mixolydisk plus stor sjua som genomgångston. Gör att ackordtonerna hamnar på slagen när du spelar åttondelar.",
+   "tip": "Spela nedåt från grundtonen i åttondelar: ackordtonerna landar då på taktslagen.",
+   "level": 3
+  }
+ ],
+ "families": {
+  "pent": "Pentatoniska och blues",
+  "mode": "Kyrkotonarter (modes)",
+  "moll": "Mollvarianter och deras lägen",
+  "exo": "Exotiska och världsmusik",
+  "sym": "Symmetriska och jazz"
+ },
+ "genres": {
+  "rock": "Rock",
+  "blues": "Blues",
+  "metal": "Metal",
+  "jazz": "Jazz",
+  "funk": "Funk",
+  "country": "Country",
+  "pop": "Pop",
+  "rnb": "Soul och R&B",
+  "reggae": "Reggae",
+  "flamenco": "Flamenco",
+  "latin": "Latin",
+  "klassiskt": "Klassiskt",
+  "folk": "Folk och keltiskt",
+  "fusion": "Fusion och prog",
+  "film": "Film och ambient",
+  "orient": "Mellanöstern och Balkan",
+  "asien": "Japanskt och östasiatiskt",
+  "surf": "Surf",
+  "gypsy": "Gypsy jazz"
+ },
+ "genreTips": {
+  "rock": "Pentatoniskt först, sedan naturlig moll och mixolydisk.",
+  "blues": "Moll-pentatoniskt och bluesskalan, blanda in dur-pentatoniskt över durackorden.",
+  "metal": "Naturlig moll, frygisk och harmonisk moll. Riffen bor ofta på låga E-strängen.",
+  "jazz": "Durskalan och dess lägen, sedan melodisk moll och förminskade skalor över dominanter.",
+  "funk": "Dorisk och moll-pentatoniskt, korta staccato-fraser med dämpning.",
+  "country": "Dur-pentatoniskt och dur-blues, med mixolydisk över 7-ackorden.",
+  "pop": "Durskala och pentatoniskt. Melodin är viktigast, enkelt räcker långt.",
+  "rnb": "Moll- och dur-pentatoniskt plus dorisk, gärna med dubbelgrepp och slides.",
+  "reggae": "Moll-pentatoniskt och dorisk, glesa fraser mellan offbeat-ackorden.",
+  "flamenco": "Frygisk dominant och frygisk över den andalusiska kadensen.",
+  "latin": "Dorisk och harmonisk moll, frygisk dominant i spanska stilar.",
+  "klassiskt": "Dur, harmonisk och melodisk moll.",
+  "folk": "Dur, mixolydisk, dorisk och sus-pentatoniskt för keltiskt.",
+  "fusion": "Lydisk, dorisk, melodisk moll och altererad.",
+  "film": "Lydisk för det drömska, harmonisk moll och heltonsskala för spänning.",
+  "orient": "Dubbel harmonisk, frygisk dominant och ungersk moll.",
+  "asien": "Hirajoshi och In-sen.",
+  "surf": "Dubbel harmonisk, frygisk dominant och moll-pentatoniskt med mycket reverb.",
+  "gypsy": "Harmonisk moll, ungersk moll och bebop dominant över arpeggion."
+ },
+ "qualities": [
+  {
+   "sym": "",
+   "name": "dur",
+   "intervals": [
+    0,
+    4,
+    7
+   ],
+   "required": [
+    0,
+    4,
+    7
+   ],
+   "formula": "1 3 5",
+   "mood": "Glatt och stabilt. Grunden i all pop, rock och folk."
+  },
+  {
+   "sym": "m",
+   "name": "moll",
+   "intervals": [
+    0,
+    3,
+    7
+   ],
+   "required": [
+    0,
+    3,
+    7
+   ],
+   "formula": "1 b3 5",
+   "mood": "Sorgset och mörkt."
+  },
+  {
+   "sym": "5",
+   "name": "power chord",
+   "intervals": [
+    0,
+    7
+   ],
+   "required": [
+    0,
+    7
+   ],
+   "formula": "1 5",
+   "mood": "Varken dur eller moll. Rock, punk och metal, tål mycket distorsion."
+  },
+  {
+   "sym": "7",
+   "name": "dominant 7",
+   "intervals": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "required": [
+    0,
+    4,
+    10
+   ],
+   "formula": "1 3 5 b7",
+   "mood": "Spänning som vill vidare. Bluesens hjärta."
+  },
+  {
+   "sym": "maj7",
+   "name": "maj7",
+   "intervals": [
+    0,
+    4,
+    7,
+    11
+   ],
+   "required": [
+    0,
+    4,
+    11
+   ],
+   "formula": "1 3 5 7",
+   "mood": "Drömskt och mjukt. Soul, bossa och indie."
+  },
+  {
+   "sym": "m7",
+   "name": "m7",
+   "intervals": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "required": [
+    0,
+    3,
+    10
+   ],
+   "formula": "1 b3 5 b7",
+   "mood": "Mjuk moll. Funk, R&B och jazz."
+  },
+  {
+   "sym": "sus2",
+   "name": "sus2",
+   "intervals": [
+    0,
+    2,
+    7
+   ],
+   "required": [
+    0,
+    2,
+    7
+   ],
+   "formula": "1 2 5",
+   "mood": "Öppet och svävande."
+  },
+  {
+   "sym": "sus4",
+   "name": "sus4",
+   "intervals": [
+    0,
+    5,
+    7
+   ],
+   "required": [
+    0,
+    5,
+    7
+   ],
+   "formula": "1 4 5",
+   "mood": "Spänt, vill lösas upp till dur."
+  },
+  {
+   "sym": "7sus4",
+   "name": "7sus4",
+   "intervals": [
+    0,
+    5,
+    7,
+    10
+   ],
+   "required": [
+    0,
+    5,
+    10
+   ],
+   "formula": "1 4 5 b7",
+   "mood": "Svävande dominant, funk och fusion."
+  },
+  {
+   "sym": "add9",
+   "name": "add9",
+   "intervals": [
+    0,
+    4,
+    7,
+    2
+   ],
+   "required": [
+    0,
+    4,
+    2
+   ],
+   "formula": "1 3 5 9",
+   "mood": "Glittrigt dur, pop och worship."
+  },
+  {
+   "sym": "6",
+   "name": "6",
+   "intervals": [
+    0,
+    4,
+    7,
+    9
+   ],
+   "required": [
+    0,
+    4,
+    9
+   ],
+   "formula": "1 3 5 6",
+   "mood": "Retro och gladt, swing och surf."
+  },
+  {
+   "sym": "m6",
+   "name": "m6",
+   "intervals": [
+    0,
+    3,
+    7,
+    9
+   ],
+   "required": [
+    0,
+    3,
+    9
+   ],
+   "formula": "1 b3 5 6",
+   "mood": "Mörk jazz, gypsy och film noir."
+  },
+  {
+   "sym": "9",
+   "name": "9",
+   "intervals": [
+    0,
+    4,
+    7,
+    10,
+    2
+   ],
+   "required": [
+    0,
+    4,
+    10,
+    2
+   ],
+   "formula": "1 3 5 b7 9",
+   "mood": "Funk och blues, fetare än 7."
+  },
+  {
+   "sym": "m9",
+   "name": "m9",
+   "intervals": [
+    0,
+    3,
+    7,
+    10,
+    2
+   ],
+   "required": [
+    0,
+    3,
+    10,
+    2
+   ],
+   "formula": "1 b3 5 b7 9",
+   "mood": "Lyxig moll, neo-soul."
+  },
+  {
+   "sym": "maj9",
+   "name": "maj9",
+   "intervals": [
+    0,
+    4,
+    7,
+    11,
+    2
+   ],
+   "required": [
+    0,
+    4,
+    11,
+    2
+   ],
+   "formula": "1 3 5 7 9",
+   "mood": "Neo-soul och jazz, väldigt mjukt."
+  },
+  {
+   "sym": "13",
+   "name": "13",
+   "intervals": [
+    0,
+    4,
+    10,
+    9,
+    2
+   ],
+   "required": [
+    0,
+    4,
+    10,
+    9
+   ],
+   "formula": "1 3 b7 13 (9)",
+   "mood": "Jazz och funk, dominant med extra färg."
+  },
+  {
+   "sym": "7#9",
+   "name": "7#9",
+   "intervals": [
+    0,
+    4,
+    7,
+    10,
+    3
+   ],
+   "required": [
+    0,
+    4,
+    10,
+    3
+   ],
+   "formula": "1 3 5 b7 #9",
+   "mood": "Hendrix-ackordet, både dur och moll på en gång."
+  },
+  {
+   "sym": "7b9",
+   "name": "7b9",
+   "intervals": [
+    0,
+    4,
+    7,
+    10,
+    1
+   ],
+   "required": [
+    0,
+    4,
+    10,
+    1
+   ],
+   "formula": "1 3 5 b7 b9",
+   "mood": "Mörk dominant, flamenco och jazz."
+  },
+  {
+   "sym": "dim",
+   "name": "förminskad",
+   "intervals": [
+    0,
+    3,
+    6
+   ],
+   "required": [
+    0,
+    3,
+    6
+   ],
+   "formula": "1 b3 b5",
+   "mood": "Spänt och instabilt."
+  },
+  {
+   "sym": "dim7",
+   "name": "dim7",
+   "intervals": [
+    0,
+    3,
+    6,
+    9
+   ],
+   "required": [
+    0,
+    3,
+    6,
+    9
+   ],
+   "formula": "1 b3 b5 bb7",
+   "mood": "Dramatiskt, stumfilm och gypsy jazz."
+  },
+  {
+   "sym": "m7b5",
+   "name": "m7b5",
+   "intervals": [
+    0,
+    3,
+    6,
+    10
+   ],
+   "required": [
+    0,
+    3,
+    6,
+    10
+   ],
+   "formula": "1 b3 b5 b7",
+   "mood": "ii-ackordet i moll, jazz."
+  },
+  {
+   "sym": "aug",
+   "name": "förstärkt",
+   "intervals": [
+    0,
+    4,
+    8
+   ],
+   "required": [
+    0,
+    4,
+    8
+   ],
+   "formula": "1 3 #5",
+   "mood": "Osäkert, glider gärna vidare."
+  },
+  {
+   "sym": "m(maj7)",
+   "name": "m(maj7)",
+   "intervals": [
+    0,
+    3,
+    7,
+    11
+   ],
+   "required": [
+    0,
+    3,
+    11
+   ],
+   "formula": "1 b3 5 7",
+   "mood": "Filmisk, spionmusik."
+  },
+  {
+   "sym": "7#5",
+   "name": "7#5",
+   "intervals": [
+    0,
+    4,
+    8,
+    10
+   ],
+   "required": [
+    0,
+    4,
+    8,
+    10
+   ],
+   "formula": "1 3 #5 b7",
+   "mood": "Jazzig spänning mot moll."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+/* Två teman via CSS-variabler. Mörkt = scen och trä (samma känsla som Gura), ljust = papper. */
+:root, [data-theme='dark'] {
+  --bg: #140e0b; --bg2: #1c1410; --card: #231912; --deep: #0f0a08; --line: #3a2b24;
+  --ink: #efe6d6; --soft: #b5a698; --mute: #7d6d61;
+  --acc: #e5432f; --acc2: #ff8a5c; --blue: #35b3c4; --gold: #e8a33d; --green: #8fc46a; --bad: #ff6b5b;
+  --wood: #3a2118; --fret: #b9b2a6; --string: #d8cfc0; --dot: #6b5d54;
+  --shadow: 0 6px 24px rgba(0, 0, 0, .35);
+  color-scheme: dark;
+}
+[data-theme='light'] {
+  --bg: #f7f1e6; --bg2: #efe6d6; --card: #fffaf2; --deep: #f2e9da; --line: #dccfbb;
+  --ink: #1f1612; --soft: #5e5047; --mute: #8f8073;
+  --acc: #c8371f; --acc2: #e0643d; --blue: #16808f; --gold: #b5761b; --green: #4b8a2a; --bad: #c8371f;
+  --wood: #c9a27c; --fret: #8a8073; --string: #6b5d54; --dot: #f7f1e6;
+  --shadow: 0 6px 20px rgba(60, 40, 20, .12);
+  color-scheme: light;
+}
+* { box-sizing: border-box }
+html, body, #root { margin: 0; min-height: 100% }
+body { background: var(--bg); color: var(--ink); font: 400 16px/1.5 Barlow, system-ui, sans-serif; -webkit-font-smoothing: antialiased }
+h1, h2, h3, .cond { font-family: 'Barlow Condensed', Barlow, system-ui, sans-serif; font-weight: 700; letter-spacing: .01em; line-height: 1.15 }
+h1 { font-size: 2.2rem; margin: 0 0 .3em } h2 { font-size: 1.5rem; margin: 1.2em 0 .4em } h3 { font-size: 1.2rem; margin: 0 0 .3em }
+a { color: var(--acc2) } p { margin: .4em 0 }
+button, select, input, textarea { font: inherit; color: inherit }
+.btn { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 10px; padding: 8px 14px; cursor: pointer; min-height: 40px; font-weight: 600 }
+.btn:hover { border-color: var(--acc2) } .btn:disabled { opacity: .5; cursor: default }
+.btn.primary { background: var(--acc); border-color: var(--acc); color: #fff }
+.btn.on { background: var(--wood); border-color: var(--acc2); color: var(--ink) }
+.btn.small { min-height: 32px; padding: 4px 10px; font-size: .9rem }
+select, input[type=text], input[type=number], input[type=email], input[type=password], textarea { background: var(--deep); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; min-height: 38px }
+input[type=range] { accent-color: var(--acc) }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; box-shadow: var(--shadow) }
+.grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)) }
+.row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center }
+.stack > * + * { margin-top: 12px }
+.lead { color: var(--soft); font-size: 1.1rem; max-width: 60ch }
+.muted { color: var(--mute) } .small { font-size: .9rem }
+.pill { display: inline-block; padding: 2px 10px; border-radius: 99px; background: var(--deep); border: 1px solid var(--line); font-size: .85rem }
+.good { color: var(--green) } .fix { color: var(--bad) } .tip { color: var(--gold) }
+.tab { font: 14px/1.35 ui-monospace, 'SF Mono', Menlo, Consolas, monospace; background: var(--deep); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; overflow-x: auto; white-space: pre }
+.explain { border-bottom: 1px dotted var(--soft); cursor: help }
+.big { font: 700 3.4rem/1 'Barlow Condensed', sans-serif }
+.bar { height: 10px; border-radius: 5px; background: var(--deep); overflow: hidden } .bar > span { display: block; height: 100%; background: var(--acc) }
+.feedback { list-style: none; padding: 0; margin: 0 } .feedback li { padding: 8px 0; border-bottom: 1px solid var(--line) } .feedback b { display: block }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0) }
+:focus-visible { outline: 2px solid var(--acc2); outline-offset: 2px }
+
+/* Layout */
+.shell { display: grid; grid-template-columns: 230px 1fr; min-height: 100vh }
+.side { background: var(--bg2); border-right: 1px solid var(--line); padding: 14px 10px; position: sticky; top: 0; height: 100vh; overflow-y: auto }
+.brand { display: flex; align-items: center; gap: 8px; font: 700 1.4rem 'Barlow Condensed', sans-serif; padding: 6px 10px 14px; color: var(--ink); text-decoration: none }
+.side nav a { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 8px; color: var(--soft); text-decoration: none; font-weight: 600 }
+.side nav a.active, .side nav a:hover { background: var(--card); color: var(--ink) }
+.side nav a .n { width: 22px; text-align: center; color: var(--mute); font-size: .8rem }
+.main { padding: 20px 28px 80px; max-width: 1200px; width: 100% }
+.topbar { display: flex; justify-content: flex-end; gap: 10px; align-items: center; margin-bottom: 10px; flex-wrap: wrap }
+@media (max-width: 860px) {
+  .shell { grid-template-columns: 1fr }
+  .side { position: fixed; inset: auto 0 0 0; height: auto; z-index: 10; border-right: 0; border-top: 1px solid var(--line); padding: 4px }
+  .side .brand, .side .extra { display: none }
+  .side nav { display: flex; overflow-x: auto; gap: 2px } .side nav a { flex-direction: column; gap: 0; font-size: .72rem; white-space: nowrap; padding: 6px 8px }
+  .main { padding: 14px 14px 110px }
+}
+
+/* Ackorddiagram och greppbräda */
+.chord { display: inline-flex; flex-direction: column; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; min-width: 120px }
+.chord b { font: 700 1.2rem 'Barlow Condensed' } .chord small { color: var(--mute); font-family: ui-monospace, monospace }
+.fb-wrap { overflow-x: auto; perspective: 900px }
+.fb-wrap svg { display: block; min-width: 900px; transition: transform .4s }
+.meter { position: relative; height: 70px; border-radius: 12px; background: var(--deep); border: 1px solid var(--line); overflow: hidden }
+.meter .zone { position: absolute; top: 0; bottom: 0; left: 46%; width: 8%; background: color-mix(in srgb, var(--green) 25%, transparent) }
+.meter .needle { position: absolute; top: 6px; bottom: 6px; width: 6px; margin-left: -3px; border-radius: 3px; background: var(--acc); transition: left .08s linear }
+.meter .needle.ok { background: var(--green) }
+.meter .ticks { position: absolute; inset: auto 0 2px 0; display: flex; justify-content: space-between; padding: 0 6px; font-size: .75rem; color: var(--mute) }
+.strings { display: flex; gap: 8px; flex-wrap: wrap }
+.strings .btn { min-width: 64px; justify-content: center }
+.strings .btn.hit { border-color: var(--green); color: var(--green) }
+.chart { width: 100%; height: auto; display: block }
+.badge { text-align: center; padding: 12px } .badge .icon { font-size: 2rem } .badge.locked { opacity: .35; filter: grayscale(1) }
+.steps { margin: 6px 0; padding-left: 1.3em } .steps li { margin: 4px 0 }
+.toast { position: fixed; right: 16px; bottom: 16px; z-index: 50; background: var(--card); border: 1px solid var(--acc2); border-radius: 12px; padding: 12px 16px; box-shadow: var(--shadow); max-width: 340px }
+@media (max-width: 860px) { .toast { bottom: 90px } }
