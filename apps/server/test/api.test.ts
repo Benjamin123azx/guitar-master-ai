@@ -81,6 +81,44 @@ describe.skipIf(!url)('API', () => {
     const ach = (await app.inject({ method: 'GET', url: '/api/achievements', headers: auth() })).json();
     expect(ach.filter((a: { unlockedAt: string | null }) => a.unlockedAt).length).toBe(2);
   });
+  it('synk mellan två enheter: pass, poster, senaste vinner, gravstenar', async () => {
+    const sync = (body: object, t = token) => app.inject({ method: 'POST', url: '/api/sync', headers: auth(t), payload: body as Record<string, unknown> });
+    const sid = '11111111-2222-4333-8444-555555555555';
+    // enhet A skickar ett pass, en låt och ett tempo
+    let r = await sync({ cursor: 0, sessions: [{ id: sid, module: 'technique', exerciseId: 'ham-2', minutes: 4, bpm: 72, metrics: { technique: 90 }, startedAt: '2026-12-10T10:00:00.000Z', updatedAt: '2026-12-10T10:05:00.000Z' }],
+      records: [{ kind: 'song', id: 'song-a', data: { title: 'Egen låt', notes: [{ start: 0, end: 1, midi: 60 }] }, updatedAt: '2026-12-10T10:00:00.000Z' }, { kind: 'bpm', id: 'ham-2', data: { bpm: 76 }, updatedAt: '2026-12-10T10:06:00.000Z' }] });
+    expect(r.statusCode).toBe(200); expect(r.json().stored).toBe(3);
+    // enhet B har aldrig synkat: får allt, även passen som skickades förut via /sessions
+    r = await sync({ cursor: 0 }); const b = r.json();
+    expect(b.sessions.find((s: { id: string }) => s.id === sid)).toMatchObject({ exerciseId: 'ham-2', bpm: 72, metrics: { technique: 90 }, date: '2026-12-10T10:00:00.000Z' });
+    expect(b.sessions.length).toBeGreaterThan(1);
+    expect(b.records.map((x: { kind: string; id: string }) => x.kind + ':' + x.id).sort()).toEqual(['bpm:ham-2', 'song:song-a']);
+    const cursorB = b.cursor;
+    // samma pass igen ger ingen dubblett
+    r = await sync({ cursor: cursorB, sessions: [{ id: sid, module: 'technique', minutes: 4, updatedAt: '2026-12-10T10:05:00.000Z' }] });
+    expect(r.json().skipped).toBe(1); expect(r.json().sessions).toEqual([]);
+    expect((await db.query('SELECT count(*)::int AS n FROM practice_sessions WHERE id = $1', [sid])).rows[0].n).toBe(1);
+    // konflikt: äldre ändring förlorar, nyare vinner
+    r = await sync({ cursor: cursorB, records: [{ kind: 'bpm', id: 'ham-2', data: { bpm: 60 }, updatedAt: '2026-12-10T09:00:00.000Z' }] });
+    expect(r.json().skipped).toBe(1);
+    r = await sync({ cursor: cursorB, records: [{ kind: 'bpm', id: 'ham-2', data: { bpm: 84 }, updatedAt: '2026-12-11T09:00:00.000Z' }] });
+    expect(r.json().records).toEqual([expect.objectContaining({ kind: 'bpm', id: 'ham-2', data: { bpm: 84 } })]);
+    expect((await db.query("SELECT current_bpm FROM exercise_progress WHERE exercise_id = 'ham-2'")).rows[0].current_bpm).toBe(84);
+    // borttagning blir en gravsten som andra enheter får
+    r = await sync({ cursor: r.json().cursor, records: [{ kind: 'song', id: 'song-a', deleted: true, updatedAt: '2026-12-12T09:00:00.000Z' }] });
+    expect(r.json().records).toEqual([expect.objectContaining({ kind: 'song', id: 'song-a', deleted: true })]);
+    // en annan användare ser inget och kan inte skriva över passet
+    r = await sync({ cursor: 0, sessions: [{ id: sid, module: 'x', minutes: 1, updatedAt: '2027-01-01T00:00:00.000Z' }] }, token2);
+    expect(r.json().sessions).toEqual([]); expect(r.json().records).toEqual([]); expect(r.json().skipped).toBe(1);
+    expect((await db.query('SELECT module FROM practice_sessions WHERE id = $1', [sid])).rows[0].module).toBe('technique');
+  });
+  it('synk delar upp stora svar i sidor', async () => {
+    const records = Array.from({ length: 450 }, (_, i) => ({ kind: 'done', id: 'ex-' + i, data: { at: '2026-12-01' }, updatedAt: '2026-12-01T00:00:00.000Z' }));
+    await app.inject({ method: 'POST', url: '/api/sync', headers: auth(token2), payload: { records } });
+    let cursor = 0, got = 0, pages = 0, more = true;
+    while (more) { const r = (await app.inject({ method: 'POST', url: '/api/sync', headers: auth(token2), payload: { cursor } })).json(); got += r.records.length; cursor = r.cursor; more = r.more; pages++ }
+    expect(got).toBe(450); expect(pages).toBe(3);
+  });
   it('AI-feedback utan nyckel säger det tydligt', async () => {
     const r = await app.inject({ method: 'POST', url: '/api/coach/feedback', headers: auth(), payload: { exercise: 'x', measurements: { a: 1 }, ruleFeedback: [] } });
     expect(r.statusCode).toBe(501);

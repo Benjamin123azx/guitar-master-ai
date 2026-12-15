@@ -3,14 +3,26 @@
  * Varje övning är exakt: vad du spelar (egen tab), hur länge, vilket tempo och när du är klar.
  * BPM = slag per minut, alltså hur många klick metronomen ger per minut.
  */
+import PROGRAM from './program.json';
+import { assignFingers, type Voicing } from './chords';
+import { padTab } from './tab';
+import { MORE } from './exercises2';
+
 export type Metric = 'precision' | 'clean' | 'timing' | 'dynamics' | 'technique' | 'vibrato' | 'bend' | 'muting';
 export interface Exercise {
   id: string; area: string; name: string; what: string; tab: string;
   startBpm: number; targetBpm: number; /** antal toner per klick: 1 fjärdedel, 2 åttondelar, 3 trioler, 4 sextondelar */ notesPerBeat: number;
   minutes: number; steps: string[]; doneWhen: string; metrics: Metric[]; level: 1 | 2 | 3;
   bendTarget?: number;
+  /** Ackord som övningen använder (namn i CHORD_SHAPES). */ chords?: string[];
+  /** Annan del av appen som övningen görs i, t.ex. /gehor. */ tool?: string;
+  /** Tidtagare i sekunder (t.ex. byten på en minut). */ timer?: number;
+  source?: string;
 }
-export const AREAS: { id: string; name: string; desc: string }[] = [
+/** Guidad övning = ingen automatisk analys (ackord, rytm, gehör). Du följer stegen och bockar av. */
+export const isGuided = (e: Exercise) => e.metrics.length === 0;
+export interface Area { id: string; name: string; desc: string; group: 'teknik' | 'program'; levels?: string }
+const TECH_AREAS: Omit<Area, 'group'>[] = [
   { id: 'alternate', name: 'Alternate picking', desc: 'Varannan ton nedslag, varannan uppslag. Grunden för snabba, jämna melodier.' },
   { id: 'economy', name: 'Economy picking', desc: 'Plektrumet fortsätter i samma riktning när du byter sträng, så handen rör sig mindre.' },
   { id: 'sweep', name: 'Sweep picking', desc: 'Ett enda långt drag över flera strängar där varje ton spelas för sig, som ett ackord ton för ton.' },
@@ -24,9 +36,13 @@ export const AREAS: { id: string; name: string; desc: string }[] = [
   { id: 'bending', name: 'Bending', desc: 'Tryck strängen åt sidan så att tonen stiger till en bestämd ton, oftast ett helt tonsteg.' },
   { id: 'skipping', name: 'String skipping', desc: 'Hoppa över en sträng mellan tonerna. Ger stora intervall och moderna linjer.' },
 ];
+export const AREAS: Area[] = [
+  ...TECH_AREAS.map((a) => ({ ...a, group: 'teknik' as const })),
+  ...PROGRAM.modules.map((m) => ({ id: m.id, name: m.name, desc: m.desc, levels: m.levels, group: 'program' as const })),
+];
 
 const E = (x: Exercise) => x;
-export const EXERCISES: Exercise[] = [
+const BASE: Exercise[] = [
   E({ id: 'alt-1', area: 'alternate', name: 'Kromatisk spindel 1-2-3-4', level: 1, what: 'Fyra fingrar, ett band var, upp över alla strängar och ner igen.',
     tab: 'e|-----------------------5-6-7-8-|\nB|-----------------5-6-7-8-------|\nG|-----------5-6-7-8-------------|\nD|-----5-6-7-8-------------------|\nA|-5-6-7-8-----------------------|\nE|-------------------------------|',
     startBpm: 60, targetBpm: 120, notesPerBeat: 2, minutes: 5, metrics: ['timing', 'clean', 'muting'],
@@ -91,6 +107,37 @@ export const EXERCISES: Exercise[] = [
     steps: ['Pekfinger på E-strängen, ringfinger två band högre på D-strängen.', 'Pekfingrets undersida dämpar A-strängen.', 'Alternate picking: ned på E, upp på D.'],
     doneWhen: 'Inga oavsiktliga toner från A-strängen i 110 BPM.' }),
 ];
+
+const TOOL: Record<string, string> = { gehor: '/gehor', transkribera: '/solo', jam: '/backing' };
+const LEVEL: Record<string, 1 | 2 | 3> = { barre: 2, treklanger: 2, mayer: 2, farg: 3, lead: 3, rytm: 3, gehor: 2 };
+export const EXERCISES: Exercise[] = [...BASE, ...MORE, ...programExercises()].map((e) => (e.tab ? { ...e, tab: padTab(e.tab) } : e));
+
+/** Ackordgrepp som övningarna använder. Strängar tjockast först, -1 = spelas inte. */
+export const CHORD_SHAPES: Record<string, Voicing> = Object.fromEntries(Object.entries(PROGRAM.chords as Record<string, (string | number)[]>).map(([name, [f, fi, barre]]) => {
+  const frets = [...String(f)].map((c) => (c === 'x' ? -1 : parseInt(c, 16)));
+  const auto = assignFingers(frets);
+  const fingers = fi ? [...String(fi)].map((c) => (c === 'x' ? 0 : Number(c))) : auto?.fingers ?? frets.map(() => 0);
+  const pl = frets.filter((x) => x > 0);
+  return [name, { frets, fingers, barre: typeof barre === 'number' ? barre : fi ? 0 : auto?.barre ?? 0, position: pl.length ? Math.min(...pl) : 0, score: 0 }];
+}));
+
+interface PEx { m: string; id: string; n: string; min: number; bpm?: number; timer?: number; tool?: string; src?: string; ch?: string[]; tab: string; txt: string[]; how: string[]; ok: string }
+/** Guras träningsprogram (sju moduler) som övningar. Bara övningar med enstämmig tab analyseras automatiskt. */
+function programExercises(): Exercise[] {
+  return (PROGRAM.exercises as PEx[]).map((d) => {
+    const area = d.id.replace(/-\d+$/, '');
+    const target = /(\d{2,3}) BPM/.exec(d.ok); const bpm = d.bpm ?? 0;
+    const bendy = /Böjning/.test(d.n); const vib = /Vibrato/.test(d.n);
+    const analyzed = !!d.tab && (d.m === 'lead' || d.m === 'mayer') && !d.ch?.length;
+    const metrics: Metric[] = !analyzed ? [] : bendy ? ['bend'] : vib ? ['vibrato', 'timing'] : ['timing', 'clean'];
+    return {
+      id: d.id, area, name: d.n, what: d.how[0], tab: d.tab, level: LEVEL[d.m] ?? 2,
+      startBpm: bpm, targetBpm: target ? Math.max(bpm, Number(target[1])) : bpm, notesPerBeat: d.m === 'rytm' ? 4 : 2, minutes: d.min,
+      steps: [...d.txt, ...d.how.slice(1)], doneWhen: d.ok, metrics, bendTarget: bendy ? 2 : undefined,
+      chords: d.ch, tool: d.tool ? TOOL[d.tool] : undefined, timer: d.timer, source: d.src,
+    };
+  });
+}
 
 /** John Mayer Master Mode: fokusområden med egna övningar (inga originaltoner från hans låtar). */
 export const MAYER_FOCUS: { id: string; name: string; why: string; drill: string; exercise?: string }[] = [

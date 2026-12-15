@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { cents, detectPitch, freqToMidi, midiToFreq, noteNameOct, type Feedback } from '@gma/core';
-import { openMic, record, releaseMic, micErrorText, roundTrip } from '../lib/mic';
+import { openMic, record, releaseMic, micErrorText, latency } from '../lib/mic';
 import { analyze } from '../lib/analyze';
 import { evaluate } from '../lib/evaluate';
 import { useMetronome } from '../components/Metronome';
@@ -40,7 +40,7 @@ export function Coach() {
         if (busy || n < rec.sr * 1.5) return; busy = true;
         const a = await analyze(all.slice(all.length - n), rec.sr, rec.t0 + (all.length - n) / rec.sr);
         const f = FOCUS[focusRef.current];
-        const L = live2.current; const r = evaluate(a, { bpm: L.met.playing ? L.bpm : undefined, gridStart: L.met.playing ? L.met.startTime() + roundTrip(mic) : undefined, notesPerBeat: L.perBeat, bendTarget: f.metrics.includes('bending') ? 2 : undefined, metrics: f.metrics });
+        const L = live2.current; const r = evaluate(a, { bpm: L.met.playing ? L.bpm : undefined, gridStart: L.met.playing ? L.met.startTime() + latency(mic) : undefined, notesPerBeat: L.perBeat, bendTarget: f.metrics.includes('bending') ? 2 : undefined, metrics: f.metrics });
         if (a.notes.length) { setFb(r.feedback); setMetrics(r.metrics) }
         busy = false;
       }, 1500);

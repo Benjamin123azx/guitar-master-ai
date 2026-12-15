@@ -80,6 +80,7 @@ guitar-master-ai/
 | 11 | Statistik | `modules/Stats.tsx` | `store.ts`, `/api/stats` |
 | 12 | Gamification | `modules/Progress.tsx` | `gamification.ts`, `/api/leaderboard` |
 | 13 | Mayer Accuracy Score | `score.ts`, `SoloTrainer.ScoreCard` | |
+| 4b | Gehörsträning | `modules/Ear.tsx` | `ear.ts`, ljudmotorn |
 
 ## Ljudanalysens kedja
 
@@ -115,7 +116,12 @@ Precisionen är testad i `packages/core/test`: tonhöjd under 1 cent på alla se
 | GET | `/api/achievements`, `/api/leaderboard` | märken, topplista 7 dagar |
 | CRUD | `/api/songs`, `/api/songs/:id/performances` | importerade låtar och betyg |
 | POST | `/api/coach/feedback` | valfri LLM-text från mätvärden (501 utan nyckel) |
+| POST | `/api/sync` | synk åt båda hållen: skickar ändringar, får allt efter `cursor` (sidor om 200, senaste vinner per id) |
 
 ## Webbens tillstånd
 
-Lokal först: `lib/store.ts` sparar pass, mål, tempo per övning och inställningar i `localStorage`, så appen fungerar offline och utan konto. Med konto skickas varje pass även till servern. React läser lagret via `useSyncExternalStore`. Moduler laddas lata (`React.lazy`), och alphaTab (1,3 MB) laddas först när någon importerar en Guitar Pro-fil.
+Lokal först: `lib/store.ts` sparar pass, mål, tempo per övning, avbockade övningar och inställningar i `localStorage`, och låtar i IndexedDB (`lib/idb.ts`, rymmer stora filer). Appen fungerar offline och utan konto, och kan installeras som app (PWA: `public/manifest.webmanifest`, `public/sw.js`).
+
+**Synk (etapp 2).** Varje lokal ändring markeras i `lib/dirty.ts` (typ:id → tid). `lib/sync.ts` skickar det markerade till `POST /api/sync` strax efter ändringen, när fliken får fokus, när nätet kommer tillbaka och varje minut. Servern ger varje ändring ett stigande nummer (`sync_seq`), och enheten hämtar allt efter sitt senaste nummer. Konflikter: senaste `updatedAt` vinner per pass-id och per post. Borttagningar skickas som gravstenar. Servern låser per användare under skrivningen så att numren följer commit-ordningen. Fördröjningskalibreringen synkas inte, den gäller bara en dator.
+
+**Fördröjning.** `core/latency.ts` hittar klicken i en inspelning (`findResponses`) och räknar ut medianen utan avvikare (`latencyFrom`). `lib/mic.ts:latency()` använder kalibreringen om den finns, annars webbläsarens uppskattning. React läser lagret via `useSyncExternalStore`. Moduler laddas lata (`React.lazy`), och alphaTab (1,3 MB) laddas först när någon importerar en Guitar Pro-fil.

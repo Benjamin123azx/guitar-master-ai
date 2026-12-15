@@ -11,6 +11,7 @@ import { practiceRoutes } from './routes/practice';
 import { progressRoutes } from './routes/progress';
 import { songRoutes } from './routes/songs';
 import { coachRoutes } from './routes/coach';
+import { syncRoutes } from './routes/sync';
 
 declare module 'fastify' {
   interface FastifyInstance { db: Db; config: Config; auth: (req: FastifyRequest, rep: FastifyReply) => Promise<void> }
@@ -36,6 +37,7 @@ export async function buildApp(config: Config, db: Db, opts: { logger?: boolean 
   await app.register(progressRoutes, { prefix: '/api' });
   await app.register(songRoutes, { prefix: '/api/songs' });
   await app.register(coachRoutes, { prefix: '/api/coach' });
+  await app.register(syncRoutes, { prefix: '/api/sync' });
   // I produktion serverar samma process den byggda webbappen (apps/web/dist)
   const web = resolve(config.webDist ?? '');
   if (config.webDist && existsSync(web)) {
